@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "genus": "Aechmea",
+  "name_ko": "에크메아",
+  "family": "Bromeliaceae",
+  "status": "draft",
+  "identification": [
+    "탱크형 로제트 흔함",
+    "가죽질 잎, 가장자리 가시",
+    "일부 은색 트리콤 가로띠",
+    "꽃차례와 꽃 구조 확인"
+  ],
+  "records": [
+    {
+      "name": "Aechmea chantinii 'Black'",
+      "name_ko": "찬티니 블랙",
+      "name_type": "cultivar",
+      "description": "검갈색 바탕, 은색 가로 띠",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/aechmea-chantinii-black",
+          "image_url": "https://tropiflora.com/cdn/shop/products/522AechmeachantiniiBlack_1200x630.jpg?v=1585227714",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea chantinii 'Black Ice'",
+      "name_ko": "블랙 아이스",
+      "name_type": "trade_label",
+      "description": "검은 바탕과 은색 띠",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://www.tokyoplants.com/items/93316994",
+          "image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/262593a45ff50ec37dbfa84208f5724b.jpg?imformat=generic",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea chantinii 'Samurai'",
+      "name_ko": "사무라이",
+      "name_type": "cultivar",
+      "description": "중앙 크림색 세로무늬",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://bromeliadparadise.com/products/aechmea-chantinii-samurai",
+          "image_url": "https://cdn.shopify.com/s/files/1/0022/4473/9133/products/aechmea-chantinii-samurai-bromeliads-bromeliad-paradise-4_1200x.jpg?v=1569275047",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea chantinii 'Shogun'",
+      "name_ko": "쇼군",
+      "name_type": "cultivar",
+      "description": "가장자리 크림색 무늬",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/aechmea-shogun",
+          "image_url": "https://tropiflora.com/cdn/shop/products/549AechmeachantiniiShogun_1200x630.jpg?v=1584642543",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea orlandiana (Rainbow trade form)",
+      "name_ko": "오를란디아나 레인보우",
+      "name_type": "trade_label",
+      "description": "황록색 검갈색 얼룩",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://bromeliadparadise.com/products/aechmea-orlandiana-cv-rainbow",
+          "image_url": "https://bromeliadparadise.com/cdn/shop/products/aechmea-orlandiana-cv-rainbow-bromeliads-bromeliad-paradise-4_600x.jpg?v=1542291447",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea orlandiana 'Ensign'",
+      "name_ko": "엔사인",
+      "name_type": "cultivar",
+      "description": "흰색 분홍색 가장자리 무늬",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://www.etsy.com/listing/862801319/aechmea-orlandiana-ensign-bromeliad",
+          "image_url": "https://i.etsystatic.com/19160581/r/il/2a6e75/5758774128/il_fullxfull.5758774128_ppvx.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        },
+        {
+          "source_url": "https://item.rakuten.co.jp/bandlaqua/62194/",
+          "image_url": "https://tshop.r10s.jp/bandlaqua/cabinet/10046131/imgrc0122350149.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea orlandiana 'Snowflake'",
+      "name_ko": "스노우플레이크",
+      "name_type": "cultivar",
+      "description": "크림색 적색 반점",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/aechmea-orlandiana-snowflake",
+          "image_url": "https://tropiflora.com/cdn/shop/files/EB5386BC-1FB1-4190-8366-2F6AEC315AC1_1200x630.jpg?v=1776798285",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea fasciata 'Primera'",
+      "name_ko": "파시아타 프리메라",
+      "name_type": "cultivar",
+      "description": "넓은 은빛 잎, 분홍 포엽",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://igiardinidigiulia.it/products/aechmea-fasciata-primera-vaso-15-cm",
+          "image_url": "https://igiardinidigiulia.it/cdn/shop/files/Aechmeafasciata-_piantadainterno-_pianta_fiorita.jpg?v=1745475383",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea nudicaulis",
+      "name_ko": "누디카울리스",
+      "name_type": "species",
+      "description": "원통형 물통, 적황색 꽃차례",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://heartgarden.com.au/dxqz/Bromeliad%20-%20Nudicaulis%20-%20Aechmea%20nudicaulis/246",
+          "image_url": "https://heartgarden.com.au/images/Bromeliadnudicaulis2.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea 'Blue Rain'",
+      "name_ko": "블루 레인",
+      "name_type": "cultivar",
+      "description": "녹색 잎, 분홍 꽃대 청보라 꽃",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://www.stamfordbotanics.co.uk/product-page/aechmea-blue-rain-blue-rain-bromeliad",
+          "image_url": "https://static.wixstatic.com/media/3843ef_6743e8e137fc4751851b191210a61b38~mv2.jpg/v1/fill/w_480%2Ch_534%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3843ef_6743e8e137fc4751851b191210a61b38~mv2.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea recurvata var. benrathii",
+      "name_ko": "레쿠르바타 벤라티아이",
+      "name_type": "variety",
+      "description": "소형, 개화시 자주색 잎",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://www.agaveville.org/viewtopic.php?t=2198",
+          "image_url": "https://www.agaveville.org/download/file.php?id=13215",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea blanchetiana",
+      "name_ko": "블란케티아나",
+      "name_type": "species",
+      "description": "대형, 주황색 발색",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://www.brookgreen.org/plant-collection/name/aechmea-blanchetiana",
+          "image_url": "https://www.brookgreen.org/sites/default/files/styles/fp_landscape_768x576/public/Aechmea%20blanchetiana%20habit.jpg.webp?itok=V_wy-9zs",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea gamosepala",
+      "name_ko": "가모세팔라",
+      "name_type": "species",
+      "description": "녹색 잎, 성냥개비형 분홍 청색 꽃차례",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/aechmea-gamosepala",
+          "image_url": "https://tropiflora.com/cdn/shop/products/421_Aechmea_gamosepala_620x.jpg?v=1546249212",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        },
+        {
+          "source_url": "https://www.gardensonline.com.au/gardenshed/plantfinder/show_2736.aspx",
+          "image_url": "https://www.gardensonline.com.au/Uploads/Plant/2736/Aechmea-gamosepala%20flower-b-Main.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea fulgens var. discolor 'Vin Rose'",
+      "name_ko": "빈 로즈",
+      "name_type": "cultivar",
+      "description": "적자색 잎, 주황 꽃",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://www.birdrocktropicals.com/aechmea-fulgens-v-discolor-cv-vin-rose/",
+          "image_url": "https://cdn11.bigcommerce.com/s-oleys7b88y/images/stencil/2048x2048/products/764/4857/image__08142.1769710906.jpg?c=2",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea distichantha",
+      "name_ko": "디스티칸타",
+      "name_type": "species",
+      "description": "길고 가시 있는 녹색 잎, 분홍 꽃차례",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://www.agaveville.org/viewtopic.php?t=3683",
+          "image_url": "https://www.agaveville.org/download/file.php?id=25503",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea fasciata variegated",
+      "name_ko": "파시아타 무늬형",
+      "name_type": "trade_label",
+      "description": "크림색 잎 가장자리",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://cultiflora.com.br/product/aechmea-fasciata-variegata/",
+          "image_url": "https://cultiflora.com.br/wp-content/uploads/2021/11/PSX_20211117_143727.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea chantinii 'De Leon'",
+      "name_ko": "드 레온",
+      "name_type": "cultivar",
+      "description": "검은 바탕 은색 띠, 주황 포엽",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://www.plantvine.com/product/aechmea-chantinii-deleon-bromeliad/",
+          "image_url": "https://www.plantvine.com/plants/Aechmea-DeLeon-Flower-Spike-853x1024.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Aechmea recurvata 'Aztec Gold'",
+      "name_ko": "아즈텍 골드",
+      "name_type": "cultivar",
+      "description": "황록색 잎, 붉은 발색",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "source_url": "https://www.bromeliad.org.au/pictures/Aechmea/AztecGold.htm",
+          "image_url": "https://www.bromeliad.org.au/pictures/Aechmea/AztecGold_e.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified",
+          "download_status": "not tested"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://fcbs.org/pictures/Aechmea.htm",
+    "https://ask.ifas.ufl.edu/publication/FP014",
+    "https://bromeliadsocietyhouston.org/common-genera/aechmea/",
+    "https://www.bromeliad.org.au/pictures/Aechmea.htm",
+    "https://bromeliad.org.au/pictures/Aechmea/chantinii.htm",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3ANames%3A5587-2",
+    "https://plants.ces.ncsu.edu/plants/aechmea-chantinii/"
+  ],
+  "care": {
+    "placement": "소형종 중상단, 밝은 간접광 및 공기순환",
+    "notes": "성체 크기 및 가시 확인, 물통 물 교환, 밑동 매몰 피함"
+  },
+  "photo_policy": "PHOTO_POLICY.md",
+  "integration": "EXTERNAL_DATABASES.md",
+  "photo_count": 20,
+  "actual_image_files": 0
+}

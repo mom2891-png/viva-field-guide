@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "genus": "Vriesea",
+  "family": "Bromeliaceae",
+  "name_ko": "브리세아",
+  "status": "draft",
+  "identification": [
+    "잎 가장자리 대체로 매끈",
+    "로제트형",
+    "일부 납작한 꽃차례",
+    "꽃잎 기부 부속체"
+  ],
+  "records": [
+    {
+      "name": "Vriesea hieroglyphica",
+      "name_ko": "히에로글리피카",
+      "name_type": "species",
+      "group": "호피형",
+      "description": "상형문자형 가로무늬",
+      "image_search_query": "Vriesea hieroglyphica",
+      "verification": "pending individual check",
+      "photos": [
+        {
+          "source_url": "https://garden.org/plants/view/147183/King-of-the-Bromeliads-Vriesea-hieroglyphica/",
+          "image_url": "https://garden.org/pics/2021-01-04/arctangent/76b597.jpg",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    },
+    {
+      "name": "Vriesea fosteriana",
+      "name_ko": "포스테리아나",
+      "name_type": "species",
+      "group": "호피형",
+      "description": "크림 녹색 적갈색 무늬",
+      "image_search_query": "Vriesea fosteriana",
+      "verification": "pending individual check",
+      "photos": [
+        {
+          "source_url": "https://theartizanway.com/products/vriesea-fosteriana-cream-and-maroon-53982",
+          "image_url": "https://theartizanway.com/cdn/shop/products/il_fullxfull.4179689417_458d_1800x1800.jpg?v=1663346856",
+          "license": "unknown",
+          "reuse_allowed": false
+        },
+        {
+          "source_url": "https://www.mein-schoener-garten.de/themen/bromelien",
+          "image_url": "https://www.mein-schoener-garten.de/sites/mein-schoener-garten.de/files/bromelien-vriesea-fosteriana-florapress_00947336.jpg",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    },
+    {
+      "name": "Vriesea gigantea",
+      "name_ko": "기간테아",
+      "name_type": "species",
+      "group": "호피형",
+      "description": "대형 녹색 무늬",
+      "image_search_query": "Vriesea gigantea",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea fenestralis",
+      "name_ko": "페네스트랄리스",
+      "name_type": "species",
+      "group": "격자형",
+      "description": "세로선과 가로무늬",
+      "image_search_query": "Vriesea fenestralis",
+      "verification": "pending individual check",
+      "photos": [
+        {
+          "source_url": "https://www.blackjungleterrariumsupply.com/Vriesea-fenestralis_p_3868.html",
+          "image_url": "https://www.blackjungleterrariumsupply.com/assets/images/vriesea%20fenestralis.jpg",
+          "license": "unknown",
+          "reuse_allowed": false
+        },
+        {
+          "source_url": "https://airplanthub.com/products/vriesea-fenestralis",
+          "image_url": "https://airplanthub.com/cdn/shop/files/image_3ec75a54-6720-49ac-9f20-2c0bf16a270e.jpg?v=1684717740&width=1200",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    },
+    {
+      "name": "Vriesea saundersii",
+      "name_ko": "사운더시아이",
+      "name_type": "species",
+      "group": "반점형",
+      "description": "회녹색 잎 적자색 반점",
+      "image_search_query": "Vriesea saundersii",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea guttata",
+      "name_ko": "구타타",
+      "name_type": "species",
+      "group": "반점형",
+      "description": "반점 및 하수 꽃차례",
+      "image_search_query": "Vriesea guttata",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea poenulata",
+      "name_ko": "포에눌라타",
+      "name_type": "species",
+      "group": "소형",
+      "description": "좁은 잎 물통",
+      "image_search_query": "Vriesea poenulata",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea racinae",
+      "name_ko": "라시나이",
+      "name_type": "species",
+      "group": "소형",
+      "description": "작은 로제트",
+      "image_search_query": "Vriesea racinae",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea scalaris",
+      "name_ko": "스칼라리스",
+      "name_type": "species",
+      "group": "소형",
+      "description": "좁은 잎",
+      "image_search_query": "Vriesea scalaris",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea flammea",
+      "name_ko": "플라메아",
+      "name_type": "species",
+      "group": "소형",
+      "description": "포복경 적색 꽃차례",
+      "image_search_query": "Vriesea flammea",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea erythrodactylon",
+      "name_ko": "에리트로닥틸론",
+      "name_type": "species",
+      "group": "소형",
+      "description": "적색 황색 꽃차례",
+      "image_search_query": "Vriesea erythrodactylon",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea carinata",
+      "name_ko": "카리나타",
+      "name_type": "species",
+      "group": "꽃차례",
+      "description": "적황색 납작한 꽃차례",
+      "image_search_query": "Vriesea carinata",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea psittacina",
+      "name_ko": "프시타시나",
+      "name_type": "species",
+      "group": "꽃차례",
+      "description": "붉은 포엽",
+      "image_search_query": "Vriesea psittacina",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea incurvata",
+      "name_ko": "인쿠르바타",
+      "name_type": "species",
+      "group": "꽃차례",
+      "description": "적색 포엽",
+      "image_search_query": "Vriesea incurvata",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea platynema",
+      "name_ko": "플라티네마",
+      "name_type": "species",
+      "group": "꽃차례",
+      "description": "넓은 잎",
+      "image_search_query": "Vriesea platynema",
+      "verification": "pending individual check",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Red Chestnut",
+      "name_ko": "레드 체스트넛",
+      "name_type": "horticultural_label",
+      "description": "적갈색",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Red Chestnut",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Megan",
+      "name_ko": "메건",
+      "name_type": "horticultural_label",
+      "description": "포스테리아나 계통",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Megan",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Black Hawaiian",
+      "name_ko": "블랙 하와이안",
+      "name_type": "horticultural_label",
+      "description": "어두운 잎",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Black Hawaiian",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Cinnamon Cream",
+      "name_ko": "시나몬 크림",
+      "name_type": "horticultural_label",
+      "description": "Red Chestnut × unknown",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Cinnamon Cream",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Fandango",
+      "name_ko": "판당고",
+      "name_type": "horticultural_label",
+      "description": "Christiane × Red Chestnut",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Fandango",
+      "photos": []
+    },
+    {
+      "name": "Vriesea RoRo",
+      "name_ko": "로로",
+      "name_type": "horticultural_label",
+      "description": "붉은 잎 뒷면",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea RoRo",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Nova",
+      "name_ko": "노바",
+      "name_type": "horticultural_label",
+      "description": "희끄무레한 무늬",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Nova",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Bianca",
+      "name_ko": "비앙카",
+      "name_type": "horticultural_label",
+      "description": "밝은 무늬",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Bianca",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Speckles",
+      "name_ko": "스페클스",
+      "name_type": "horticultural_label",
+      "description": "반점",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Speckles",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Daintree Forest",
+      "name_ko": "데인트리 포레스트",
+      "name_type": "horticultural_label",
+      "description": "gigantea × fosteriana",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Daintree Forest",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Snowman",
+      "name_ko": "스노우맨",
+      "name_type": "horticultural_label",
+      "description": "밝은 잎",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Snowman",
+      "photos": []
+    },
+    {
+      "name": "Vriesea platynema variegated",
+      "name_ko": "플라티네마 무늬형",
+      "name_type": "horticultural_label",
+      "description": "세로무늬",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea platynema variegated",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Astrid",
+      "name_ko": "아스트리드",
+      "name_type": "horticultural_label",
+      "description": "복수 적색 꽃차례",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Astrid",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Charlotte",
+      "name_ko": "샬롯",
+      "name_type": "horticultural_label",
+      "description": "황적색 분지 꽃차례",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Charlotte",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Christiane",
+      "name_ko": "크리스티아네",
+      "name_type": "horticultural_label",
+      "description": "적색 꽃차례",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Christiane",
+      "photos": []
+    },
+    {
+      "name": "Vriesea Poelmanii",
+      "name_ko": "포엘마니",
+      "name_type": "horticultural_label",
+      "description": "적황색 꽃차례",
+      "registration_status": "unverified",
+      "image_search_query": "Vriesea Poelmanii",
+      "photos": []
+    }
+  ],
+  "related_taxa": [
+    [
+      "Vriesea splendens",
+      "Lutheria splendens"
+    ],
+    [
+      "Vriesea ospinae",
+      "Goudaea ospinae"
+    ],
+    [
+      "Vriesea imperialis",
+      "Alcantarea imperialis"
+    ],
+    [
+      "Vriesea sanguinolenta",
+      "Werauhia sanguinolenta"
+    ]
+  ],
+  "sources": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3ANames%3A328332-2",
+    "https://bromeliad.nl/taxonlist/?genus=Vriesea",
+    "https://www.bromeliad.org.au/pictures/Vriesea.htm",
+    "https://plants.ces.ncsu.edu/plants/vriesea/",
+    "https://www.bromeliad.org.au/pictures/Vriesea/racinae.htm",
+    "https://bromeliad.org.au/pictures/Vriesea/Fandango.htm",
+    "https://www.bromeliad.org.au/pictures/Vriesea/RoRo.htm"
+  ],
+  "care": {
+    "placement": "소형 착생종 중상단, 밝은 간접광, 통풍",
+    "water": "탱크형 물 정기 교환, 밑동 매몰 금지",
+    "size": "성체 크기 개별 확인"
+  },
+  "integration": "EXTERNAL_DATABASES.md"
+}

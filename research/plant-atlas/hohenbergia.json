@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "genus": "Hohenbergia",
+  "family": "Bromeliaceae",
+  "name_ko": "호헨베르기아",
+  "status": "draft",
+  "identification": [
+    "일부 병형 로제트",
+    "가죽질 잎 및 가시",
+    "은색 트리콤",
+    "분지형 꽃차례"
+  ],
+  "taxonomy_warning": "leopoldo-horstii 유통 개체의 동정 혼란: https://bromeliad.org.au/pictures/Hohenbergia/leopoldo-horstii.htm",
+  "records": [
+    {
+      "name": "Hohenbergia leopoldo-horstii",
+      "name_ko": "레오폴도 호르스티",
+      "name_type": "species",
+      "description": "병형, 가죽질, 갈색 반점",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia leopoldo-horstii whole plant",
+      "photos": [
+        {
+          "source_url": "https://item.rakuten.co.jp/bandlaqua/62213/",
+          "image_url": "https://shop.r10s.jp/bandlaqua/cabinet/12697372/imgrc0149880136.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "local_path": null,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name": "Hohenbergia pennae",
+      "name_ko": "펜나이",
+      "name_type": "species",
+      "description": "항아리형, 잎 50–100cm",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia pennae whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia castellanosii",
+      "name_ko": "카스텔라노시아이",
+      "name_type": "species",
+      "description": "깔때기형, 대형",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia castellanosii whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia catingae var. elongata",
+      "name_ko": "카팅가이 엘론가타",
+      "name_type": "trade_label",
+      "description": "길쭉한 로제트; 변종명 검증 필요",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia catingae var. elongata whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia correia-araujoi",
+      "name_ko": "코레이아 아라우조이",
+      "name_type": "species",
+      "description": "은백색 불규칙 띠, 둥근 잎 끝과 작은 돌기",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia correia-araujoi whole plant",
+      "photos": [
+        {
+          "source_url": "https://shopee.com.my/Bromeliad-Hohenbergia-Correia-Araujoi-Pup-%28Larger-Form%29-i.215312513.22020650748",
+          "image_url": "https://down-my.img.susercontent.com/file/my-11134207-23010-1pqyn6nxaxmvf4",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "local_path": null,
+          "status": "reference_only"
+        },
+        {
+          "source_url": "https://bioone.org/journals/cactus-and-succulent-journal/volume-93/issue-3/015.093.0306/Rediscovering-Natural-Populations-of-Hohenbergia-correia-araujoi-Pereira--Moutinho/10.2985/015.093.0306.full",
+          "image_url": "https://bioone.org/ContentImages/Journals/casu/93/3/015.093.0306/graphic/img-z4-1_210.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "local_path": null,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name": "Hohenbergia vestita",
+      "name_ko": "베스티타",
+      "name_type": "species",
+      "description": "은빛 표면 후보",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia vestita whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia burle-marxii",
+      "name_ko": "부를레마르시",
+      "name_type": "species",
+      "description": "ridleyi 유사",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia burle-marxii whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia ridleyi",
+      "name_ko": "리들레이",
+      "name_type": "species",
+      "description": "correia-araujoi 비교종",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia ridleyi whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia stellata",
+      "name_ko": "스텔라타",
+      "name_type": "species",
+      "description": "넓은 잎, 분지형 꽃차례",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia stellata whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia rosea",
+      "name_ko": "로세아",
+      "name_type": "species",
+      "description": "장밋빛 발색 가능",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia rosea whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia edmundoi",
+      "name_ko": "에드문도이",
+      "name_type": "species",
+      "description": "속간 교배 유통 사례",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia edmundoi whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia blanchetii",
+      "name_ko": "블란케티",
+      "name_type": "species",
+      "description": "녹색 잎",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia blanchetii whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia leopoldo-horstii typical",
+      "name_ko": "일반형",
+      "name_type": "trade_label",
+      "description": "녹색, 벌어진 로제트",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia leopoldo-horstii typical whole plant",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/hohenbergia-leopoldohorstii",
+          "image_url": "https://tropiflora.com/cdn/shop/products/2385-4_Hohenbergia_leopoldo-horstii_620x.jpg?v=1554128603",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "local_path": null,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name": "Hohenbergia leopoldo-horstii Dark Clone",
+      "name_ko": "다크 클론",
+      "name_type": "trade_label",
+      "description": "짙은 잎, 병형",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia leopoldo-horstii Dark Clone whole plant",
+      "photos": [
+        {
+          "source_url": "https://thebotanicalassembly.com/products/bromeliad-sp-2",
+          "image_url": "https://thebotanicalassembly.com/cdn/shop/products/Plant-063.jpg?v=1629289475",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "local_path": null,
+          "status": "reference_only"
+        },
+        {
+          "source_url": "https://www.birdrocktropicals.com/hohenbergia-leopoldo-horstii-dark-clone/",
+          "image_url": "https://cdn11.bigcommerce.com/s-oleys7b88y/images/stencil/2048x2048/products/841/2127/IMG_0008_2__46759.1571428057.jpg?c=2",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "local_path": null,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name": "Hohenbergia leopoldo-horstii Black Form",
+      "name_ko": "블랙 폼",
+      "name_type": "trade_label",
+      "description": "검녹색 발색",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia leopoldo-horstii Black Form whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia Purple Majesty",
+      "name_ko": "퍼플 마제스티",
+      "name_type": "cultivar_candidate",
+      "description": "자주색, 판매처 교배 정보",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia Purple Majesty whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia Ice Tea",
+      "name_ko": "아이스 티",
+      "name_type": "trade_label",
+      "description": "병형 갈색 계열 후보",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia Ice Tea whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia Black Snow",
+      "name_ko": "블랙 스노우",
+      "name_type": "cultivar_candidate",
+      "description": "판매처 2026 BCR 등록 주장, 독립 검증 필요",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia Black Snow whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia Stellata Pink",
+      "name_ko": "스텔라타 핑크",
+      "name_type": "trade_label",
+      "description": "분홍 꽃차례 후보",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia Stellata Pink whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia Capricorn series",
+      "name_ko": "카프리콘 계열",
+      "name_type": "hybrid_series",
+      "description": "개별 품종 미확인",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia Capricorn series whole plant",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia edmundoi × Neoregelia mooreana",
+      "name_ko": "에드문도이 × 무레아나",
+      "name_type": "intergeneric_hybrid_candidate",
+      "description": "판매처 교배명",
+      "verification": "pending individual review",
+      "image_search_query": "Hohenbergia edmundoi × Neoregelia mooreana whole plant",
+      "photos": []
+    }
+  ],
+  "sources": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30009902-2",
+    "https://bromeliad.nl/taxonlist?genus=Hohenbergia",
+    "https://www.bromeliad.org.au/pictures/Hohenbergia2.htm",
+    "https://bromeliad.org.au/pictures/Hohenbergia/leopoldo-horstii.htm",
+    "https://bromeliad.org.au/pictures/Hohenbergia/correia-araujoi.htm",
+    "https://www.worldfloraonline.org/taxon/wfo-0000442186",
+    "https://frontierplants.shop-pro.jp/?pid=158822836",
+    "https://shouchiku-en.jp/view/item/000000000974",
+    "https://bullisbrom.com/product-category/hohenbergia/"
+  ],
+  "photo_acquisition": {
+    "actual_files": 0,
+    "reference_urls": 6,
+    "attempted_url": "https://thebotanicalassembly.com/cdn/shop/products/Plant-063.jpg?v=1629289475",
+    "error": "curl DNS resolution failure in container",
+    "policy": "PHOTO_POLICY.md"
+  },
+  "care": {
+    "placement": "밝고 통풍 좋은 상단, 건조 적응종은 상시 고습 피함",
+    "notes": "성체 크기, 가시, 배수 확인; 탱크 물 교환"
+  },
+  "integration": "EXTERNAL_DATABASES.md"
+}

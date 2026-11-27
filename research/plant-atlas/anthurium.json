@@ -260,7 +260,16 @@
       "group": "하수형",
       "name": "pallidiflorum",
       "image_search_query": "Anthurium pallidiflorum",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://floramagnifica.com.au/products/anthurium-pallidoflorum",
+          "image_url": "https://floramagnifica.com.au/cdn/shop/files/rn-image_picker_lib_temp_e12ab3b1-716b-4173-8a41-dc7d7274f089.png?v=1780576229",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
@@ -313,14 +322,32 @@
       "group": "로제트",
       "name": "hookeri",
       "image_search_query": "Anthurium hookeri",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://eureka-farms.com/products/anthurium-hookeri-birds-nest-live-indoor-plant",
+          "image_url": "https://eureka-farms.com/cdn/shop/products/image_e6a2f9d1-d666-46d6-9dce-e0900d9a9660.jpg?v=1645665291&width=1780",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "로제트",
       "name": "plowmanii",
       "image_search_query": "Anthurium plowmanii",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://thursd.com/articles/10-special-or-rare-houseplants-to-add-to-your-urban-jungle",
+          "image_url": "https://thursd.com/storage/media/74699/The-giant-leaves-of-the-Anthurium-plowmanii.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
@@ -341,7 +368,16 @@
       "group": "갈라진 잎",
       "name": "pedatoradiatum",
       "image_search_query": "Anthurium pedatoradiatum",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://growtropicals.com/products/anthurium-pedatoradiatum",
+          "image_url": "https://growtropicals.com/cdn/shop/files/pedatoradiatum.jpg?v=1711635775",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
@@ -383,14 +419,32 @@
       "group": "착생 등",
       "name": "bakeri",
       "image_search_query": "Anthurium bakeri",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.bestplants.hu/anthurium-bakeri-5136",
+          "image_url": "https://bestplants.cdn.shoprenter.hu/custom/bestplants/image/cache/w900h900wt1q100/product/Novenyek/Kontyviragfelek/Anthurium/BP2743_Anthurium_Bakeri/BP2743_Anthurium_Bakeri_5.jpg.webp?lastmod=1743518656.1713257902",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "착생 등",
       "name": "wendlingeri",
       "image_search_query": "Anthurium wendlingeri",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://growtropicals.com/products/anthurium-wendlingeri",
+          "image_url": "https://growtropicals.com/cdn/shop/files/wendlingeri-1.jpg?v=1741357051&width=1080",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {

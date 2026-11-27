@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "genus": "Billbergia",
+  "family": "Bromeliaceae",
+  "name_ko": "빌베르기아",
+  "status": "draft",
+  "identification": [
+    "원통형 로제트 흔함",
+    "가시 있는 잎 가장자리",
+    "트리콤 은색 가로띠",
+    "로제트 밖 꽃차례"
+  ],
+  "records": [
+    {
+      "name": "Billbergia vittata",
+      "name_ko": "비타타",
+      "description": "은색 가로띠",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia vittata",
+      "photos": []
+    },
+    {
+      "name": "Billbergia zebrina",
+      "name_ko": "제브리나",
+      "description": "은백색 가로띠",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia zebrina",
+      "photos": []
+    },
+    {
+      "name": "Billbergia saundersii",
+      "name_ko": "사운더시아이",
+      "description": "흰색 분홍 반점",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia saundersii",
+      "photos": []
+    },
+    {
+      "name": "Billbergia marmorata",
+      "name_ko": "마르모라타",
+      "description": "대리석 무늬",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia marmorata",
+      "photos": []
+    },
+    {
+      "name": "Billbergia chlorosticta",
+      "name_ko": "클로로스틱타",
+      "description": "밝은 반점",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia chlorosticta",
+      "photos": []
+    },
+    {
+      "name": "Billbergia horrida",
+      "name_ko": "호리다",
+      "description": "단단한 가시 잎",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia horrida",
+      "photos": []
+    },
+    {
+      "name": "Billbergia nutans",
+      "name_ko": "누탄스",
+      "description": "하수 분홍 꽃차례",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia nutans",
+      "photos": [
+        {
+          "source_url": "https://usagardenhub.com/queens-tears-billbergia/",
+          "image_url": "https://usagardenhub.com/wp-content/uploads/2024/10/Queens-Tears-Billbergia.jpg",
+          "license": "unknown",
+          "reuse_allowed": false
+        },
+        {
+          "source_url": "https://www.orquidariomogimirim.com.br/bromelia-billbergia-nutans",
+          "image_url": "https://cdn.awsli.com.br/800x800/1539/1539472/produto/170841599/brom-lia-billbergia-nutans-1-8g7qhnzd3l.png",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    },
+    {
+      "name": "Billbergia pyramidalis",
+      "name_ko": "피라미달리스",
+      "description": "직립 적색 꽃차례",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia pyramidalis",
+      "photos": []
+    },
+    {
+      "name": "Billbergia amoena",
+      "name_ko": "아모에나",
+      "description": "다양한 잎, 분홍 포엽",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia amoena",
+      "photos": []
+    },
+    {
+      "name": "Billbergia distachia",
+      "name_ko": "디스타키아",
+      "description": "가느다란 꽃차례",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia distachia",
+      "photos": []
+    },
+    {
+      "name": "Billbergia alfonsi-joannis",
+      "name_ko": "알폰시 요아니스",
+      "description": "하수 꽃차례",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia alfonsi-joannis",
+      "photos": []
+    },
+    {
+      "name": "Billbergia leptopoda",
+      "name_ko": "렙토포다",
+      "description": "가느다란 꽃차례",
+      "name_type": "species_candidate",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia leptopoda",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Darth Vader",
+      "name_ko": "다스베이더",
+      "description": "검은 잎 은색 띠",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Darth Vader",
+      "photos": [
+        {
+          "source_url": "https://bromeliadparadise.com/products/billbergia-darth-vader",
+          "image_url": "https://bromeliadparadise.com/cdn/shop/products/billbergia-darth-vader-bromeliads-bromeliad-paradise-4_600x.jpg?v=1542293005",
+          "license": "unknown",
+          "reuse_allowed": false
+        },
+        {
+          "source_url": "https://yurupu.com/billbergia-darth-vader/",
+          "image_url": "https://yurupu.com/wp-content/uploads/2018/06/billbergia-darth-vader-16.jpg",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    },
+    {
+      "name": "Billbergia La Noche",
+      "name_ko": "라 노체",
+      "description": "어두운 잎",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia La Noche",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Domingos Martins",
+      "name_ko": "도밍고스 마르틴스",
+      "description": "적갈색 흰 반점",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Domingos Martins",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Hallelujah",
+      "name_ko": "할렐루야",
+      "description": "자주색 분홍 반점",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Hallelujah",
+      "photos": [
+        {
+          "source_url": "https://www.orquidario4e.com.br/bromelia-billbergia-hallelujah",
+          "image_url": "https://cdn.awsli.com.br/2500x2500/2446/2446161/produto/188024552/45d5e44392.jpg",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    },
+    {
+      "name": "Billbergia Moulin Rouge",
+      "name_ko": "물랑루즈",
+      "description": "적색 반점",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Moulin Rouge",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Las Manchas",
+      "name_ko": "라스 만차스",
+      "description": "반점",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Las Manchas",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Alakai",
+      "name_ko": "알라카이",
+      "description": "색상 대비",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Alakai",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Beadleman",
+      "name_ko": "비들맨",
+      "description": "반점과 띠",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Beadleman",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Novena",
+      "name_ko": "노베나",
+      "description": "적색",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Novena",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Teng Ee",
+      "name_ko": "텡 이",
+      "description": "반점과 띠",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Teng Ee",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Casa Blanca",
+      "name_ko": "카사 블랑카",
+      "description": "밝은 무늬",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Casa Blanca",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Limestone",
+      "name_ko": "라임스톤",
+      "description": "회백색 무늬",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Limestone",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Poquito Mas",
+      "name_ko": "포키토 마스",
+      "description": "소형 후보",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Poquito Mas",
+      "photos": []
+    },
+    {
+      "name": "Billbergia Poquito Blanco",
+      "name_ko": "포키토 블랑코",
+      "description": "소형 후보",
+      "name_type": "horticultural_label",
+      "verification": "pending individual nomenclature and morphology review",
+      "image_search_query": "Billbergia Poquito Blanco",
+      "photos": []
+    }
+  ],
+  "parentage": [
+    {
+      "name": "Darth Vader",
+      "parents": [
+        "La Noche",
+        "Domingos Martins"
+      ],
+      "source": "https://bromeliadparadise.com/products/billbergia-darth-vader"
+    },
+    {
+      "name": "Hallelujah",
+      "parents": [
+        "Domingos Martins",
+        "Ed McWilliams"
+      ],
+      "breeder": "Don Beadle",
+      "year": 1988,
+      "source": "https://www.bromeliad.org.au/pictures/Billbergia/Hallelujah.htm"
+    }
+  ],
+  "sources": [
+    "https://powo.science.kew.org/taxon/30006865-2",
+    "https://fcbs.org/pictures/Billbergia.htm",
+    "https://www.bromeliad.org.au/pictures/Billbergia.htm",
+    "https://bromeliadsocietyhouston.org/common-genera/billbergia/",
+    "https://www.bromeliad.org.au/pictures/Billbergia/DomingosMartins.htm",
+    "https://www.bromeliad.org.au/pictures/Billbergia/Hallelujah.htm",
+    "https://www.bromeliad.com/collections/billbergia"
+  ],
+  "care": {
+    "placement": "중상단 착생, 밝은 간접광 및 통풍",
+    "notes": "성체 크기 및 잎 가시 개별 확인; 물통 물 교환; 밑동 매몰 금지"
+  },
+  "integration": "EXTERNAL_DATABASES.md"
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "genus": "Homalomena",
+  "name_ko": "호말로메나",
+  "family": "Araceae",
+  "status": "draft",
+  "identification": [
+    "지생 중심, 일부 계류성",
+    "근경에서 모여 올라오는 잎",
+    "잎자루 기부 엽초",
+    "암꽃과 수꽃이 분리된 육수꽃차례",
+    "색과 질감만으로 종 확정 불가"
+  ],
+  "care": {
+    "temperature_c": [
+      22,
+      28
+    ],
+    "humidity_percent": [
+      75,
+      90
+    ],
+    "light": "약~중광",
+    "placement": "중하단, 습윤하되 배수 및 통풍 확보",
+    "notes": "종별 차이; 지생종 근경 생장점 매몰 금지; 동물 수액 접촉 주의"
+  },
+  "sources": [
+    "https://powo.science.kew.org/taxon/30057762-2",
+    "https://www.aroidpedia.com/homalomena-identification",
+    "https://www.alsgh.com/keys/dokey.php?f=HomalomenaComplexKey.txt",
+    "https://m-r-g-r.com/?category_id=5ca017f00283af2ddd04ca92",
+    "https://esuoh-neerg-eht.com/product-category/%E3%83%9B%E3%83%9E%E3%83%AD%E3%83%A1%E3%83%8A/",
+    "https://nature-web.ocnk.net/phone/news-detail/958",
+    "https://phytotaxa.mapress.com/pt/article/view/phytotaxa.751.1.5"
+  ],
+  "groups": [
+    {
+      "name_ko": "휴밀리스 그린",
+      "name": "H. humilis green",
+      "group": "green velvet",
+      "description": "녹색 타원형 벨벳 잎",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena humilis green",
+      "photos": []
+    },
+    {
+      "name_ko": "그린 내로우 세카다우",
+      "name": "H. humilis Green Narrow Sekadau",
+      "group": "green velvet",
+      "description": "좁고 긴 잎",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena humilis Green Narrow Sekadau",
+      "photos": []
+    },
+    {
+      "name_ko": "벨벳 리프 링가",
+      "name": "H. sp. Velvet Leaf Lingga",
+      "group": "green velvet",
+      "description": "벨벳 잎",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Velvet Leaf Lingga",
+      "photos": []
+    },
+    {
+      "name_ko": "실버벨벳 제이드",
+      "name": "H. sp. Silver Velvet Jade Singkep",
+      "group": "green silver",
+      "description": "은녹색 반사광",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Silver Velvet Jade Singkep",
+      "photos": []
+    },
+    {
+      "name_ko": "휴밀리스 레드벨벳",
+      "name": "H. humilis Red Velvet",
+      "group": "red velvet",
+      "description": "어두운 성숙엽, 구리색 신엽, 적색 잎자루",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena humilis Red Velvet",
+      "photos": [
+        {
+          "source_url": "https://www.garnelio.de/homalomena-humilis-red-velvet-etablierte-pflanze-10cm-natureholic-green-label",
+          "image_url": "https://www.garnelio.de/media/image/51/89/8d/Homalomena-humilis-Red-Velvet-new-4iNR1SeD2BO3gT.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name_ko": "마운트 베사르 레드",
+      "name": "H. sp. Mt. Besar Type Red",
+      "group": "red velvet",
+      "description": "갈색 잎, 붉은 잎자루",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Mt. Besar Type Red",
+      "photos": [
+        {
+          "source_url": "https://auctions.yahoo.co.jp/jp/auction/1126465164",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0502/users/ea43020141b5d1719416a2459d97a94948e9b439/i-img1024x1024-1708938355gwtnwr648198.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name_ko": "레드 슈트 벨벳",
+      "name": "H. sp. Red Shoot Velvet",
+      "group": "red velvet",
+      "description": "구리색 신엽",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Red Shoot Velvet",
+      "photos": [
+        {
+          "source_url": "https://plants2023.base.shop/items/89090212",
+          "image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/c904ac63a30929a0fa227ed84f5ebba5.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name_ko": "앰버 벨벳",
+      "name": "H. sp. Amber Velvet Kepulauan Riau",
+      "group": "amber",
+      "description": "갈색 계열",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Amber Velvet Kepulauan Riau",
+      "photos": []
+    },
+    {
+      "name_ko": "세카다우 라왁 레드스템",
+      "name": "H. sp. Kpg. Rawak Sekadau ZOE0226-10",
+      "group": "silver red",
+      "description": "은녹색 잎, 적자색 잎자루",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Kpg. Rawak Sekadau ZOE0226-10",
+      "photos": [
+        {
+          "source_url": "https://toikichi.shopselect.net/items/138418274",
+          "image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/412f141d99af2813b852bb81ca849e57.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name_ko": "실버 레드",
+      "name": "H. sp. Silver Red",
+      "group": "silver red",
+      "description": "은회색 잎, 붉은 잎자루",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Silver Red",
+      "photos": [
+        {
+          "source_url": "https://plants2023.base.shop/items/105643630",
+          "image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/abf019c629cb85e0b813dd7334b1384a.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name_ko": "휴밀리스 블랙벨벳",
+      "name": "H. humilis Black Velvet Lingga",
+      "group": "dark velvet",
+      "description": "검녹색",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena humilis Black Velvet Lingga",
+      "photos": []
+    },
+    {
+      "name_ko": "블랙벨벳 내로우",
+      "name": "H. sp. Black Velvet Narrow Sulawesi",
+      "group": "dark velvet",
+      "description": "좁은 어두운 잎",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Black Velvet Narrow Sulawesi",
+      "photos": []
+    },
+    {
+      "name_ko": "파항 블랙",
+      "name": "H. sp. Pahang Black",
+      "group": "dark",
+      "description": "파항 유통형",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Pahang Black",
+      "photos": []
+    },
+    {
+      "name_ko": "삼바스 메탈릭",
+      "name": "H. sp. Sambas ZOE1125-18a",
+      "group": "dark metallic",
+      "description": "보라색 은색 광택 및 입체 잎맥",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Sambas ZOE1125-18a",
+      "photos": [
+        {
+          "source_url": "https://toikichi.shopselect.net/items/138425674",
+          "image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/ce1b25ca3e039bf3605ac56c2be9dad3.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name_ko": "아체 실버",
+      "name": "H. sp. Aceh Silver LA0613-00",
+      "group": "silver",
+      "description": "은빛",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Aceh Silver LA0613-00",
+      "photos": []
+    },
+    {
+      "name_ko": "이부시긴 벨벳",
+      "name": "H. sp. いぶし銀ベルベット",
+      "group": "silver velvet",
+      "description": "은회색 광택",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. いぶし銀ベルベット",
+      "photos": [
+        {
+          "source_url": "https://plants2023.base.shop/items/89091011",
+          "image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/126cc63253b3c18709c6c3b1041f97d1.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name_ko": "플래티넘 벨벳",
+      "name": "H. sp. Platinum Velvet Black Platinum",
+      "group": "silver",
+      "description": "은빛 반사광",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Platinum Velvet Black Platinum",
+      "photos": []
+    },
+    {
+      "name_ko": "실버 실드",
+      "name": "Homalomena Silver Shield",
+      "group": "silver",
+      "description": "넓은 은빛 잎",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena Silver Shield",
+      "photos": []
+    },
+    {
+      "name_ko": "카메클라돈 무늬종",
+      "name": "H. sp. Chamaecladon clade variegated Sumatera Utara",
+      "group": "variegated",
+      "description": "황록색 무늬",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena sp. Chamaecladon clade variegated Sumatera Utara",
+      "photos": [
+        {
+          "source_url": "https://esuoh-neerg-eht.com/product/2024-11-6-%F0%9F%A6%8D-tgk-r50827lh-%F0%9F%A6%8D-homalomena-sp-chamaecladon-clade-variegated-from-sumatera-utara-%E3%83%9B%E3%83%9E%E3%83%AD%E3%83%A1%E3%83%8A%E6%96%91%E5%85%A5%E3%82%8A/",
+          "image_url": "https://esuoh-neerg-eht.com/jetb/wp-content/uploads/2024/11/IMG_4158-scaled.jpeg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name_ko": "블랙벨벳 무늬종",
+      "name": "H. humilis Black Velvet variegated Lingga",
+      "group": "variegated",
+      "description": "어두운 잎 밝은 무늬",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena humilis Black Velvet variegated Lingga",
+      "photos": []
+    },
+    {
+      "name_ko": "루베스켄스 무늬종",
+      "name": "H. rubescens variegated",
+      "group": "variegated",
+      "description": "백색 크림색 무늬",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena rubescens variegated",
+      "photos": []
+    },
+    {
+      "name_ko": "셀비",
+      "name": "Homalomena Selby",
+      "group": "variegated",
+      "description": "녹색 얼룩무늬",
+      "name_type": "trade_label",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena Selby",
+      "photos": [
+        {
+          "source_url": "https://quartzbotanicals.com/products/homalomena-selby-6",
+          "image_url": "https://quartzbotanicals.com/cdn/shop/files/20240417-153011.jpg?v=1713386011",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only"
+        }
+      ]
+    },
+    {
+      "name_ko": "루베스켄스",
+      "name": "Homalomena rubescens",
+      "group": "species",
+      "description": "넓은 하트형 잎",
+      "name_type": "species",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena rubescens",
+      "photos": []
+    },
+    {
+      "name_ko": "아로마티카",
+      "name": "Homalomena aromatica",
+      "group": "species",
+      "description": "향기 나는 조직",
+      "name_type": "species",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena aromatica",
+      "photos": []
+    },
+    {
+      "name_ko": "엑스페디타",
+      "name": "Homalomena expedita",
+      "group": "species",
+      "description": "넓은 화살촉형 잎, 물가",
+      "name_type": "species",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena expedita",
+      "photos": []
+    },
+    {
+      "name_ko": "아르두아",
+      "name": "Homalomena ardua",
+      "group": "species",
+      "description": "광택과 적색 잎 뒷면",
+      "name_type": "species",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena ardua",
+      "photos": []
+    },
+    {
+      "name_ko": "요세피아이",
+      "name": "Homalomena josefii",
+      "group": "species",
+      "description": "대형",
+      "name_type": "species",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena josefii",
+      "photos": []
+    },
+    {
+      "name_ko": "렉스",
+      "name": "Homalomena rex",
+      "group": "species",
+      "description": "강한 주름과 뒤로 말리는 가장자리",
+      "name_type": "species",
+      "verification": "photo identity and nomenclature pending review",
+      "image_search_query": "Homalomena rex",
+      "photos": []
+    }
+  ],
+  "related_taxa": [
+    {
+      "name": "Adelonema wallisii",
+      "synonym": "Homalomena wallisii",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3ANames%3A77155029-1",
+      "photos": [
+        {
+          "source_url": "https://babutropical.base.shop/items/100542450",
+          "image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/5e32352850294c43152f8b2666c51061.jpg",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    }
+  ]
+}

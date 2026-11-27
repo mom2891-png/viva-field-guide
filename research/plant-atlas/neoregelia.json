@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "genus": "Neoregelia",
+  "family": "Bromeliaceae",
+  "extends": "bromeliaceae.json",
+  "status": "draft",
+  "records": [
+    {
+      "name": "Neoregelia punctatissima",
+      "name_ko": "풍크타티시마",
+      "name_type": "species",
+      "description": "소형, 적색 반점",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia punctatissima",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia olens",
+      "name_ko": "올렌스",
+      "name_type": "species",
+      "description": "뾰족한 잎",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia olens",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia burle-marxii",
+      "name_ko": "부를레마르시",
+      "name_type": "species",
+      "description": "적색과 밝은 반점",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia burle-marxii",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia sarmentosa",
+      "name_ko": "사르멘토사",
+      "name_type": "species",
+      "description": "포복경",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia sarmentosa",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia zonata",
+      "name_ko": "조나타",
+      "name_type": "species",
+      "description": "가로무늬",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia zonata",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia carcharodon",
+      "name_ko": "카르카로돈",
+      "name_type": "species",
+      "description": "대형, 가시",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia carcharodon",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia princeps",
+      "name_ko": "프린켑스",
+      "name_type": "species",
+      "description": "넓은 로제트",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia princeps",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia meyendorffii",
+      "name_ko": "메이엔도르피",
+      "name_type": "species",
+      "description": "중심부 발색",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia meyendorffii",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia 'Wee Willy'",
+      "name_ko": "위 윌리",
+      "name_type": "cultivar",
+      "description": "황록색, 적갈색 가로무늬",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia 'Wee Willy'",
+      "photos": [
+        {
+          "source_url": "https://capeoasis.net/products/neoregelia-wee-willie",
+          "image_url": "https://capeoasis.net/cdn/shop/products/Neo._Wee_Willie_530x%402x.jpg?v=1535269015",
+          "license": "unknown",
+          "reuse_allowed": false
+        },
+        {
+          "source_url": "https://www.etsy.com/listing/1236766230/bromeliad-neoregelia-wee-willy-offset",
+          "image_url": "https://i.etsystatic.com/16534371/r/il/3de65a/3988511239/il_fullxfull.3988511239_tcm7.jpg",
+          "license": "unknown",
+          "reuse_allowed": false
+        },
+        {
+          "source_url": "https://tropiflora.com/products/neoregelia-wee-willy",
+          "image_url": "https://tropiflora.com/cdn/shop/products/1986-3-Neoregelia-Wee-Willy_620x.jpg?v=1637249897",
+          "license": "unknown",
+          "reuse_allowed": false
+        },
+        {
+          "source_url": "https://www.birdrocktropicals.com/neoregelia-wee-willy/",
+          "image_url": "https://cdn11.bigcommerce.com/s-oleys7b88y/images/stencil/2048x2048/products/892/2306/39A2BD1E-BCA9-402C-AF55-C65885127BE9__86549.1688190532.jpg?c=2",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    },
+    {
+      "name": "Neoregelia 'Donger'",
+      "name_ko": "동거",
+      "name_type": "cultivar",
+      "description": "소형",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia 'Donger'",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia 'Baby Doll'",
+      "name_ko": "베이비 돌",
+      "name_type": "cultivar",
+      "description": "로제트",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia 'Baby Doll'",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia 'Mini Misso'",
+      "name_ko": "미니 미소",
+      "name_type": "cultivar",
+      "description": "소형 후보",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia 'Mini Misso'",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia 'Jade Fire'",
+      "name_ko": "제이드 파이어",
+      "name_type": "cultivar",
+      "description": "녹색 적색",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia 'Jade Fire'",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia 'Groves Red Tiger'",
+      "name_ko": "그로브스 레드 타이거",
+      "name_type": "cultivar",
+      "description": "호피무늬",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia 'Groves Red Tiger'",
+      "photos": []
+    },
+    {
+      "name": "Neoregelia 'Eye of the Tiger'",
+      "name_ko": "아이 오브 더 타이거",
+      "name_type": "cultivar",
+      "description": "잎 무늬",
+      "verification": "pending individual review",
+      "image_search_query": "Neoregelia 'Eye of the Tiger'",
+      "photos": []
+    }
+  ],
+  "sources": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3ANames%3A328327-2",
+    "https://fcbs.org/pictures/Neo.htm",
+    "https://www.bromeliad.org.au/pictures/Neoregelia.htm",
+    "https://www.bromeliad.org.au/pictures/Neoregelia/A_Key.htm",
+    "https://bromeliad.nl/bromNames.php",
+    "https://www.botanicgardens.org.au/our-science/our-collections/plant-names-and-classifications/bromeliads"
+  ],
+  "scope": "supplementary records; not exhaustive; photo files not copied"
+}

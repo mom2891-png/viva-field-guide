@@ -15,49 +15,112 @@
       "group": "은색 잎맥·벨벳",
       "name": "crystallinum",
       "image_search_query": "Anthurium crystallinum",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.cocaflora.com/pl/p/Anthurium-crystallinum-60cm/840624",
+          "image_url": "https://www.cocaflora.com/userdata/public/gfx/70897/Anthurium-crystallinum--60cm.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "은색 잎맥·벨벳",
       "name": "clarinervium",
       "image_search_query": "Anthurium clarinervium",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.bestplants.hu/anthurium-clarinervium-4003",
+          "image_url": "https://bestplants.cdn.shoprenter.hu/custom/bestplants/image/data/product/Novenyek/Kontyviragfelek/Anthurium/BP2227_Anthurium_clarinervium/Anthurium_clarinervium24_cr.png.webp?lastmod=1732391664.1713257902",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "은색 잎맥·벨벳",
       "name": "magnificum",
       "image_search_query": "Anthurium magnificum",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.logees.com/collections/anthurium-plants",
+          "image_url": "https://www.logees.com/cdn/shop/files/anthurium_magnificum_-_light_copy.jpg?v=1751920166&width=1200",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "은색 잎맥·벨벳",
       "name": "regale",
       "image_search_query": "Anthurium regale",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.limitedleaves.com/en/anthurium-regale.html",
+          "image_url": "https://cdn.webshopapp.com/shops/347478/files/457590205/regale-o19.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "은색 잎맥·벨벳",
       "name": "forgetii",
       "image_search_query": "Anthurium forgetii",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.hojuen-ec.com/view/item/000000002392",
+          "image_url": "https://makeshop-multi-images.akamaized.net/hojuen/itemimages/000000002392_SGo7Ayx.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "은색 잎맥·벨벳",
       "name": "dressleri",
       "image_search_query": "Anthurium dressleri",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://amazonplantsperu.com/products/anthurium-dresslerii-eastern-panama-pure-specie-exact-plant",
+          "image_url": "https://amazonplantsperu.com/cdn/shop/files/PhotoRoom-20240314_091721_4.png?v=1740765098",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "다크벨벳",
       "name": "papillilaminum",
       "image_search_query": "Anthurium papillilaminum",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://curiousplantkiller.com/products/anthurium-papillilaminum",
+          "image_url": "https://curiousplantkiller.com/cdn/shop/files/A.Papillilaminum_1.jpg?v=1745012240",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
@@ -71,7 +134,16 @@
       "group": "다크벨벳",
       "name": "aff. besseae",
       "image_search_query": "Anthurium aff. besseae",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://kla.vn/plant/anthurium-besseae-aff/",
+          "image_url": "https://kla.vn/wp-content/uploads/2024/01/Anthurium-besseae-aff-KLAVN-3.webp",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
@@ -85,7 +157,16 @@
       "group": "엠보싱",
       "name": "luxurians",
       "image_search_query": "Anthurium luxurians",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.plantthatplant.com/collections/anthuriums-copy",
+          "image_url": "https://www.plantthatplant.com/cdn/shop/files/Anthurium_luxurians_2bf772a6-bd79-49de-93e8-b2dba7a252ad.jpg?v=1771784816",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
@@ -99,14 +180,32 @@
       "group": "엠보싱",
       "name": "luxurians 'Platinum'",
       "image_search_query": "Anthurium luxurians 'Platinum'",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.houseofkojo.com/products/anthurium-luxurians",
+          "image_url": "https://www.houseofkojo.com/cdn/shop/files/platinum-1_61728875-ed5f-4f6e-aa6e-866e773c6bb0_1800x1800.jpg?v=1741361810",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "엠보싱",
       "name": "radicans × luxurians",
       "image_search_query": "Anthurium radicans × luxurians",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://growtropicals.com/collections/best-selling-houseplants/products/anthurium-radicans-x-luxurians",
+          "image_url": "https://growtropicals.com/cdn/shop/products/anthurium-radicans-x-luxurians-plants-growtropicals-113458_1800x1800.jpg?v=1717156156",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {

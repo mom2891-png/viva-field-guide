@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "family": "Bromeliaceae",
+  "name_ko": "브로멜리아드",
+  "status": "draft_pending_individual_taxon_and_photo_verification",
+  "identification": [
+    "로제트",
+    "흡수성 잎 트리콤",
+    "일부 탱크 형성",
+    "자구",
+    "꽃차례 구조와 잎 가장자리"
+  ],
+  "genera": [
+    {
+      "name": "Neoregelia",
+      "name_ko": "네오레겔리아",
+      "description": "중심 물통 내부 꽃, 로제트",
+      "image_search_query": "Neoregelia bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Billbergia",
+      "name_ko": "빌베르기아",
+      "description": "원통형 로제트, 돌출 꽃차례",
+      "image_search_query": "Billbergia bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Aechmea",
+      "name_ko": "에크메아",
+      "description": "가시 잎, 돌출 꽃차례",
+      "image_search_query": "Aechmea bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Hohenbergia",
+      "name_ko": "호헨베르기아",
+      "description": "일부 병형 로제트",
+      "image_search_query": "Hohenbergia bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Nidularium",
+      "name_ko": "니둘라리움",
+      "description": "중심 포엽",
+      "image_search_query": "Nidularium bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Canistropsis",
+      "name_ko": "카니스트롭시스",
+      "description": "중심 포엽",
+      "image_search_query": "Canistropsis bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Vriesea",
+      "name_ko": "브리세아",
+      "description": "매끈한 잎, 일부 납작한 꽃차례",
+      "image_search_query": "Vriesea bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Guzmania",
+      "name_ko": "구즈마니아",
+      "description": "화려한 포엽",
+      "image_search_query": "Guzmania bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Lutheria",
+      "name_ko": "루테리아",
+      "description": "일부 줄무늬 잎",
+      "image_search_query": "Lutheria bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Wallisia",
+      "name_ko": "왈리시아",
+      "description": "시아네아의 분홍 꽃차례",
+      "image_search_query": "Wallisia bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Tillandsia",
+      "name_ko": "틸란드시아",
+      "description": "트리콤, 착생",
+      "image_search_query": "Tillandsia bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Dyckia",
+      "name_ko": "디키아",
+      "description": "가시, 건조지 지생",
+      "image_search_query": "Dyckia bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Hechtia",
+      "name_ko": "헥티아",
+      "description": "가시, 건조지",
+      "image_search_query": "Hechtia bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Orthophytum",
+      "name_ko": "오르토피툼",
+      "description": "지생, 별형",
+      "image_search_query": "Orthophytum bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Cryptanthus",
+      "name_ko": "크립탄투스",
+      "description": "납작한 지생 로제트",
+      "image_search_query": "Cryptanthus bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Brocchinia",
+      "name_ko": "브로키니아",
+      "description": "일부 식충성",
+      "image_search_query": "Brocchinia bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Catopsis",
+      "name_ko": "카톱시스",
+      "description": "일부 곤충 포획",
+      "image_search_query": "Catopsis bromeliad",
+      "photos": []
+    },
+    {
+      "name": "Ananas",
+      "name_ko": "아나나스",
+      "description": "파인애플 열매",
+      "image_search_query": "Ananas bromeliad",
+      "photos": []
+    }
+  ],
+  "groups": [
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia lilliputiana",
+      "name_ko": "릴리푸티아나",
+      "name_type": "species",
+      "group": "miniature",
+      "description": "작은 잎, 포복경",
+      "image_search_query": "Neoregelia lilliputiana",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia ampullacea",
+      "name_ko": "암풀라세아",
+      "name_type": "species",
+      "group": "miniature",
+      "description": "병형 로제트, 가로무늬",
+      "image_search_query": "Neoregelia ampullacea",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia pauciflora",
+      "name_ko": "파우시플로라",
+      "name_type": "species",
+      "group": "miniature",
+      "description": "좁은 로제트",
+      "image_search_query": "Neoregelia pauciflora",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Chiquita Linda'",
+      "name_ko": "치키타 린다",
+      "name_type": "cultivar",
+      "group": "miniature",
+      "description": "lilliputiana × Fireball",
+      "image_search_query": "Neoregelia 'Chiquita Linda'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Small Fry'",
+      "name_ko": "스몰 프라이",
+      "name_type": "cultivar",
+      "group": "miniature",
+      "description": "소형",
+      "image_search_query": "Neoregelia 'Small Fry'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Fireball' × ampullacea",
+      "name_ko": "파이어볼 × 암풀라세아",
+      "name_type": "hybrid",
+      "group": "miniature",
+      "description": "약 10cm 폭 유통 개체",
+      "image_search_query": "Neoregelia 'Fireball' × ampullacea",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Fireball'",
+      "name_ko": "파이어볼",
+      "name_type": "cultivar",
+      "group": "red",
+      "description": "광량에 따른 적색 발색",
+      "image_search_query": "Neoregelia 'Fireball'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Red of Rio'",
+      "name_ko": "레드 오브 리오",
+      "name_type": "cultivar",
+      "group": "red",
+      "description": "세로무늬",
+      "image_search_query": "Neoregelia 'Red of Rio'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Pimiento'",
+      "name_ko": "피미엔토",
+      "name_type": "cultivar",
+      "group": "red",
+      "description": "적색",
+      "image_search_query": "Neoregelia 'Pimiento'",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "label": "Neoregelia 'Pimiento'",
+          "source_url": "https://www.etsy.com/listing/4302218431/neoregelia-pimiento-bromeliad",
+          "image_url": "https://i.etsystatic.com/16534371/r/il/3aedc7/7008034580/il_680x540.7008034580_765q.jpg",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Kilauea Fire'",
+      "name_ko": "킬라우에아 파이어",
+      "name_type": "cultivar",
+      "group": "red",
+      "description": "적색",
+      "image_search_query": "Neoregelia 'Kilauea Fire'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Wild Raspberry'",
+      "name_ko": "와일드 라즈베리",
+      "name_type": "cultivar",
+      "group": "pink",
+      "description": "분홍 적색 무늬",
+      "image_search_query": "Neoregelia 'Wild Raspberry'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Pink Magic'",
+      "name_ko": "핑크 매직",
+      "name_type": "cultivar",
+      "group": "pink",
+      "description": "분홍빛",
+      "image_search_query": "Neoregelia 'Pink Magic'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia tigrina",
+      "name_ko": "티그리나",
+      "name_type": "species",
+      "group": "banded",
+      "description": "가로무늬",
+      "image_search_query": "Neoregelia tigrina",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia chlorosticta",
+      "name_ko": "클로로스틱타",
+      "name_type": "species",
+      "group": "spotted",
+      "description": "적색 잎 녹색 반점",
+      "image_search_query": "Neoregelia chlorosticta",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Tiger Cub'",
+      "name_ko": "타이거 컵",
+      "name_type": "cultivar",
+      "group": "banded",
+      "description": "줄무늬",
+      "image_search_query": "Neoregelia 'Tiger Cub'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Hannibal Lecter'",
+      "name_ko": "한니발 렉터",
+      "name_type": "cultivar",
+      "group": "banded",
+      "description": "검붉은 가로무늬",
+      "image_search_query": "Neoregelia 'Hannibal Lecter'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Gympie Tiger'",
+      "name_ko": "김피 타이거",
+      "name_type": "cultivar",
+      "group": "banded",
+      "description": "가로무늬",
+      "image_search_query": "Neoregelia 'Gympie Tiger'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia 'Tiny Tot'",
+      "name_ko": "타이니 톳",
+      "name_type": "trade_label",
+      "group": "spotted",
+      "description": "녹색 잎 붉은 반점",
+      "image_search_query": "Neoregelia 'Tiny Tot'",
+      "verification": "pending individual review",
+      "photos": [
+        {
+          "label": "Neoregelia 'Tiny Tot'",
+          "source_url": "https://collectorsonline.com.au/products/neoregelia-tiny-tot-green-red-spotted",
+          "image_url": "https://collectorsonline.com.au/cdn/shop/files/IMG_7001.jpg?v=1771979725&width=2048",
+          "license": "unknown",
+          "reuse_allowed": false
+        }
+      ]
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia carolinae 'Tricolor'",
+      "name_ko": "카롤리나이 트리컬러",
+      "name_type": "cultivar",
+      "group": "variegated",
+      "description": "크림색 세로무늬",
+      "image_search_query": "Neoregelia carolinae 'Tricolor'",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia spectabilis",
+      "name_ko": "스펙타빌리스",
+      "name_type": "species",
+      "group": "tip_color",
+      "description": "붉은 잎 끝",
+      "image_search_query": "Neoregelia spectabilis",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia concentrica",
+      "name_ko": "콘센트리카",
+      "name_type": "species",
+      "group": "dark",
+      "description": "자주색 무늬",
+      "image_search_query": "Neoregelia concentrica",
+      "verification": "pending individual review",
+      "photos": []
+    },
+    {
+      "genus": "Neoregelia",
+      "name": "Neoregelia marmorata",
+      "name_ko": "마르모라타",
+      "name_type": "species",
+      "group": "spotted",
+      "description": "불규칙 반점",
+      "image_search_query": "Neoregelia marmorata",
+      "verification": "pending individual review",
+      "photos": []
+    }
+  ],
+  "photo_references": [
+    {
+      "label": "Neoregelia mixed",
+      "source_url": "https://bens-jungle.com/sortimente",
+      "image_url": "https://bens-jungle.com/media/image/product/11822/lg/neoregelia-bromelien-mix-5.jpg",
+      "license": "unknown",
+      "reuse_allowed": false,
+      "identity": "seller label; not independently verified"
+    },
+    {
+      "label": "Neoregelia 'Pimiento'",
+      "source_url": "https://www.etsy.com/listing/4302218431/neoregelia-pimiento-bromeliad",
+      "image_url": "https://i.etsystatic.com/16534371/r/il/3aedc7/7008034580/il_680x540.7008034580_765q.jpg",
+      "license": "unknown",
+      "reuse_allowed": false,
+      "identity": "seller label; not independently verified"
+    },
+    {
+      "label": "Neoregelia 'Tiny Tot'",
+      "source_url": "https://collectorsonline.com.au/products/neoregelia-tiny-tot-green-red-spotted",
+      "image_url": "https://collectorsonline.com.au/cdn/shop/files/IMG_7001.jpg?v=1771979725&width=2048",
+      "license": "unknown",
+      "reuse_allowed": false,
+      "identity": "seller label; not independently verified"
+    },
+    {
+      "label": "Cryptanthus mixed",
+      "source_url": "https://www.dehner.de/product/erdbromelien-set-cryptanthus-4-teilig-X008416166?sku=8416166",
+      "image_url": "https://cdn.dehner.de/is/150020/1f5d8ab6e918552177ec66a2b938c458f/c1/-/8416166_WE_DE_001_CryptanthusSetT9?quality=75&x=3840",
+      "license": "unknown",
+      "reuse_allowed": false,
+      "identity": "seller label; not independently verified"
+    }
+  ],
+  "sources": [
+    "https://www.fcbs.org/picgenus.htm",
+    "https://fcbs.org/pictures/Neo.htm",
+    "https://www.bromeliad.org.au/pictures/Neoregelia.htm",
+    "https://www.neherpetoculture.com/neoregelias",
+    "https://www.fcbs.org/articles/neo_key.htm",
+    "https://www.rhs.org.uk/plants/bromeliads/growing-guide",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3ANames%3A30000083-2",
+    "https://www.rhs.org.uk/plants/80504/neoregelia-fireball/details",
+    "https://www.neherpetoculture.com/vivariumconstruction101"
+  ],
+  "care": {
+    "tank_epiphytes": "중상단 유목, 밝은 간접광, 통풍, 생장점 매몰 금지, 물통 물 정기 교환",
+    "xeric": "건조 적응종은 상시 고습 환경 피함",
+    "terrestrial": "종에 맞는 배수 기질",
+    "animal_safety": "농약 잔류 및 날카로운 가시 주의"
+  }
+}

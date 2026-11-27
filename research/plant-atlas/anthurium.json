@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "genus": "Anthurium",
+  "name_ko": "안스리움",
+  "family": "Araceae",
+  "status": "draft_pending_verification",
+  "identification": [
+    "잎자루 끝 관절",
+    "집합맥이 흔함",
+    "양성화가 배열된 육수꽃차례"
+  ],
+  "notes": "외형만으로 종 확정 불가. 사진 및 학명 검증 필요.",
+  "groups": [
+    {
+      "group": "은색 잎맥·벨벳",
+      "name": "crystallinum",
+      "image_search_query": "Anthurium crystallinum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "은색 잎맥·벨벳",
+      "name": "clarinervium",
+      "image_search_query": "Anthurium clarinervium",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "은색 잎맥·벨벳",
+      "name": "magnificum",
+      "image_search_query": "Anthurium magnificum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "은색 잎맥·벨벳",
+      "name": "regale",
+      "image_search_query": "Anthurium regale",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "은색 잎맥·벨벳",
+      "name": "forgetii",
+      "image_search_query": "Anthurium forgetii",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "은색 잎맥·벨벳",
+      "name": "dressleri",
+      "image_search_query": "Anthurium dressleri",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "다크벨벳",
+      "name": "papillilaminum",
+      "image_search_query": "Anthurium papillilaminum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "다크벨벳",
+      "name": "nigrolaminum",
+      "image_search_query": "Anthurium nigrolaminum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "다크벨벳",
+      "name": "aff. besseae",
+      "image_search_query": "Anthurium aff. besseae",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "다크벨벳",
+      "name": "carlablackiae",
+      "image_search_query": "Anthurium carlablackiae",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "엠보싱",
+      "name": "luxurians",
+      "image_search_query": "Anthurium luxurians",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "엠보싱",
+      "name": "radicans",
+      "image_search_query": "Anthurium radicans",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "엠보싱",
+      "name": "luxurians 'Platinum'",
+      "image_search_query": "Anthurium luxurians 'Platinum'",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "엠보싱",
+      "name": "radicans × luxurians",
+      "image_search_query": "Anthurium radicans × luxurians",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "엠보싱",
+      "name": "rugulosum",
+      "image_search_query": "Anthurium rugulosum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "엠보싱",
+      "name": "veitchii",
+      "image_search_query": "Anthurium veitchii",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "하수형",
+      "name": "warocqueanum",
+      "image_search_query": "Anthurium warocqueanum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "하수형",
+      "name": "pallidiflorum",
+      "image_search_query": "Anthurium pallidiflorum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "하수형",
+      "name": "vittarifolium",
+      "image_search_query": "Anthurium vittarifolium",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "하수형",
+      "name": "friedrichsthalii",
+      "image_search_query": "Anthurium friedrichsthalii",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "하수형",
+      "name": "pendens",
+      "image_search_query": "Anthurium pendens",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "하수형",
+      "name": "metallicum",
+      "image_search_query": "Anthurium metallicum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "로제트",
+      "name": "hookeri",
+      "image_search_query": "Anthurium hookeri",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "로제트",
+      "name": "plowmanii",
+      "image_search_query": "Anthurium plowmanii",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "로제트",
+      "name": "jenmanii",
+      "image_search_query": "Anthurium jenmanii",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "로제트",
+      "name": "superbum",
+      "image_search_query": "Anthurium superbum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "갈라진 잎",
+      "name": "pedatoradiatum",
+      "image_search_query": "Anthurium pedatoradiatum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "갈라진 잎",
+      "name": "polyschistum",
+      "image_search_query": "Anthurium polyschistum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "갈라진 잎",
+      "name": "clavigerum",
+      "image_search_query": "Anthurium clavigerum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "갈라진 잎",
+      "name": "pandurilaminum",
+      "image_search_query": "Anthurium pandurilaminum",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "착생 등",
+      "name": "scandens",
+      "image_search_query": "Anthurium scandens",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "착생 등",
+      "name": "gracile",
+      "image_search_query": "Anthurium gracile",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "착생 등",
+      "name": "bakeri",
+      "image_search_query": "Anthurium bakeri",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "착생 등",
+      "name": "wendlingeri",
+      "image_search_query": "Anthurium wendlingeri",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "원예형",
+      "name": "crystallinum variegated",
+      "image_search_query": "Anthurium crystallinum variegated",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "원예형",
+      "name": "vittarifolium variegated",
+      "image_search_query": "Anthurium vittarifolium variegated",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "원예형",
+      "name": "Ace of Spades",
+      "image_search_query": "Anthurium Ace of Spades",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "원예형",
+      "name": "Dorayaki",
+      "image_search_query": "Anthurium Dorayaki",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "원예형",
+      "name": "Silver Blush",
+      "image_search_query": "Anthurium Silver Blush",
+      "photos": [],
+      "verification": "pending"
+    },
+    {
+      "group": "원예형",
+      "name": "andraeanum variegated",
+      "image_search_query": "Anthurium andraeanum variegated",
+      "photos": [],
+      "verification": "pending"
+    }
+  ]
+}

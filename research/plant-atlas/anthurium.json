@@ -212,21 +212,48 @@
       "group": "엠보싱",
       "name": "rugulosum",
       "image_search_query": "Anthurium rugulosum",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.carnivero.com/products/anthurium-rugulosum",
+          "image_url": "https://www.carnivero.com/cdn/shop/products/IMG_3166_grande.jpg?v=1626551953",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "엠보싱",
       "name": "veitchii",
       "image_search_query": "Anthurium veitchii",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.etsy.com/listing/1220430002/anthurium-veitchii-king-live-tropical",
+          "image_url": "https://i.etsystatic.com/21938888/r/il/d28313/7452681387/il_570xN.7452681387_f99l.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
       "group": "하수형",
       "name": "warocqueanum",
       "image_search_query": "Anthurium warocqueanum",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://viveroflorecer.com/products/anturio-warocqueanum",
+          "image_url": "https://cdn.shopify.com/s/files/1/0714/4590/5587/files/anturio-warocqueanum-1735060.jpg?v=1754931387",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
@@ -240,7 +267,16 @@
       "group": "하수형",
       "name": "vittarifolium",
       "image_search_query": "Anthurium vittarifolium",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://fauniflora.pt/anthurium-vittarifolium",
+          "image_url": "https://fauniflora.pt/pub/media/catalog/product/cache/77a1ca5f7161c3d7b56cf5decfd75530/f/b/fb5d6374-4e0b-423c-b6d9-a98c192c0809.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {
@@ -261,7 +297,16 @@
       "group": "하수형",
       "name": "metallicum",
       "image_search_query": "Anthurium metallicum",
-      "photos": [],
+      "photos": [
+        {
+          "source_url": "https://www.carnivero.com/products/anthurium-metallicum",
+          "image_url": "https://www.carnivero.com/cdn/shop/products/IMG_6064_grande.jpg?v=1673621440",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "identity": "source label, not independently verified"
+        }
+      ],
       "verification": "pending"
     },
     {

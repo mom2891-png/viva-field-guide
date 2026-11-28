@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "genus": "Guzmania",
+  "name_ko": "구즈마니아",
+  "family": "Bromeliaceae",
+  "subfamily": "Tillandsioideae",
+  "status": "draft",
+  "overview": "중남미·카리브해 및 일부 플로리다의 주로 착생성 브로멜리아드. 매끄러운 띠형 잎과 물 저장 로제트, 화려한 포엽. New Bromeliad Taxon List 223 인정종 기준(분류 체계에 따라 변동).",
+  "identification": [
+    "대체로 가시 없는 잎 가장자리",
+    "광택 있는 띠형 잎",
+    "실제 꽃과 포엽 구분",
+    "산귀네아처럼 낮은 꽃차례도 존재"
+  ],
+  "visual_groups": [
+    "잎 무늬·발색",
+    "별 모양 포엽",
+    "직립·원뿔형 꽃차례",
+    "원예 교배형"
+  ],
+  "records": [
+    {
+      "name": "Guzmania musaica",
+      "name_ko": "무사이카",
+      "name_type": "species",
+      "description": "광택 있는 넓은 녹색 잎, 불규칙한 가로무늬. 개화 전에도 관상 가치. 브리세아 무늬종과 꽃차례 비교 필요.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.wonderseeds.ca/online-store/Mosaic-Urn-Bromeliad-p685820189",
+          "image_url": "https://d2j6dbq0eux0bg.cloudfront.net/images/75306259/4468361134.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania sanguinea",
+      "name_ko": "산귀네아",
+      "name_type": "species",
+      "description": "개화기에 중앙 잎이 넓게 붉어지고 낮은 중앙 꽃차례에 황색 꽃. 네오레겔리아와 비슷한 실루엣.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/guzmania-sanguinea",
+          "image_url": "https://tropiflora.com/cdn/shop/products/459-2Guzmaniasanguinea_1200x630.jpg?v=1585234229",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania lingulata",
+      "name_ko": "링굴라타",
+      "name_type": "species",
+      "description": "매끄러운 넓은 녹색 띠형 잎, 별처럼 펼쳐진 적색 포엽. 교배품종과 혼동 주의.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://codai.net/sanpham/cay-guzmania-lingulata-scarlet-star-lap-chuc-hoa-chau-nhua-10cm-hoa-mau-ngau-nhien/",
+          "image_url": "https://vn1.vdrive.vn/codai.net/2022/02/cay-guzmania-lingulata-scarlet-star-lap-chuc-hoa-chau-nhua-demo-3.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania lingulata var. minor",
+      "name_ko": "미노르",
+      "name_type": "variety_candidate",
+      "description": "소형 로제트와 좁은 잎, 적색 포엽. 판매처 Guzmania minor 표기; 현재 분류 및 동일성 확인 필요.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://ecuageneraus.com/products/guzmania-minor-1",
+          "image_url": "https://ecuageneraus.com/cdn/shop/files/Guzmania_minor.jpg?v=1744290115",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania wittmackii",
+      "name_ko": "비트마키아이",
+      "name_type": "species",
+      "description": "길고 넓은 녹색 잎, 적색·크림색 포엽. 링굴라타와 교배형 존재.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.bromeliad.org.au/pictures/Guzmania/wittmackii2.htm",
+          "image_url": "https://www.bromeliad.org.au/pictures/Guzmania/wittmackii_g.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania zahnii",
+      "name_ko": "자흐니아이",
+      "name_type": "species",
+      "description": "길쭉한 잎, 적색 포엽과 황색 꽃차례; 세로무늬 계통 존재.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://chlorobase.com/us/plants/guzmania/zahnii",
+          "image_url": "https://cdn.chlorobase.com/plants/guzmania/zahnii/subimage-0.webp",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania conifera",
+      "name_ko": "코니페라",
+      "name_type": "species",
+      "description": "원뿔·솔방울형 적황색 꽃차례와 넓은 잎, 대형.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.elicriso.it/es/como_cultivar/guzmania/",
+          "image_url": "https://www.elicriso.it/es/como_cultivar/guzmania/g-conifera.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania monostachia",
+      "name_ko": "모노스타키아",
+      "name_type": "species",
+      "description": "단일 직립 꽃차례, 녹색 하부와 적색 상부 포엽, 흰색 꽃. 착생 습성.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.inaturalist.org/taxa/163447-Guzmania-monostachia",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25315559/original.jpeg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania monostachia 'Best Clone'",
+      "name_ko": "베스트 클론",
+      "name_type": "trade_label",
+      "description": "좁고 긴 곡선형 잎과 적색 꽃차례 끝; 선별형 유통명.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/guzmania-monostachia-best-clone",
+          "image_url": "https://tropiflora.com/cdn/shop/products/8780-Guzmania-monostachia-Best-Clone_1200x630.jpg?v=1545476496",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania dissitiflora 'Major'",
+      "name_ko": "디시티플로라 메이저",
+      "name_type": "trade_label",
+      "description": "가늘고 성긴 적색 꽃대에 황색 꽃이 간격을 두고 배열.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://shopping.planchu.jp/products/200004",
+          "image_url": "https://shopping.planchu.jp/cdn/shop/files/200004_2.jpg?v=1726490516&width=1445",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania 'Hilda'",
+      "name_ko": "힐다",
+      "name_type": "cultivar_candidate",
+      "description": "녹색 잎과 높게 솟은 레몬색 포엽.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://club.global.flowers/en/guzmania/24028-guzmania-hilda",
+          "image_url": "https://club.global.flowers/upload/iblock/e3d/ns4o7g43p7r8lgeztsvuxg9n4b8bo5jm/14782.webp",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania 'Ostara'",
+      "name_ko": "오스타라",
+      "name_type": "cultivar_candidate",
+      "description": "주황빛 적색 포엽, 휘어지는 녹색 잎.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://gardify.de/pflanze/3041/Guzmanie-Ostara",
+          "image_url": "https://gardify.de/_next/image?q=75&url=https%3A%2F%2Fgardifybackend2.sslbeta.de%2Fproxy%2Fintern%3FimagePath%3DPlantImages%2Fguzmaniahybride_blws034585.jpg&w=640",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania 'Denise'",
+      "name_ko": "데니스",
+      "name_type": "cultivar_candidate",
+      "description": "판매처 사진은 크림색 가장자리 무늬, 다른 자료와 불일치 가능. 정확한 품종 정체 검증 필요.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.shopbonitabromeliads.com/product/guzmania-denise/149",
+          "image_url": "https://142721169.cdn6.editmysite.com/uploads/1/4/2/7/142721169/5ZF7BMUF4F3AEBBXMJBZQC75.jpeg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Guzmania hybrid (magenta, unidentified)",
+      "name_ko": "자홍색 미동정 교배형",
+      "name_type": "unidentified",
+      "description": "자홍색 다층 포엽, 정확한 품종 미확인. 템포로 단정하지 않음.",
+      "verification": "source label; photo identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://ernur.kz/uy-turmys/ana-zhuregi-gusmaniya-gulin-osiru-ote-onai",
+          "image_url": "https://static.ernur.kz/article/63f785510b499.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    }
+  ],
+  "similar_taxa": [
+    {
+      "names": [
+        "Guzmania",
+        "Vriesea"
+      ],
+      "comparison": "꽃차례 형태 겹침. 전형적인 브리세아는 납작한 이열 꽃차례, 구즈마니아는 방사상 포엽 흔함. 확정은 꽃 구조 필요."
+    },
+    {
+      "names": [
+        "Guzmania sanguinea",
+        "Neoregelia"
+      ],
+      "comparison": "낮은 중앙 꽃차례와 붉은 잎 유사; 구즈마니아 잎 가장자리 대체로 매끄러움."
+    }
+  ],
+  "care": {
+    "temperature": "20–28°C 원예 관리 시작점, 종별 차이",
+    "light": "중간~밝은 여과광, 직사광선 순화",
+    "humidity": "습윤하되 공기순환 확보",
+    "substrate": "바크 등 통기성 기질, 밑동 매몰 금지",
+    "water": "탱크 물 정기 교환, 뿌리 침수 금지",
+    "propagation": "개별 로제트 개화 후 서서히 쇠퇴; 자구 충분히 성장 후 분리",
+    "vivarium": "45×45×60cm 중단 또는 배수되는 하단; 소형 minor 계통 우선, 대형 conifera 제외, musaica 성체 폭 확인; 농약 잔류와 동물 안전성 확인"
+  },
+  "sources": [
+    "https://bromeliad.nl/taxonlist/?genus=Guzmania",
+    "https://plants.ces.ncsu.edu/plants/guzmania/",
+    "https://plants.ces.ncsu.edu/plants/guzmania-musaica/",
+    "https://www.rhs.org.uk/plants/8142/guzmania-lingulata/details",
+    "https://hortflora.rbg.vic.gov.au/taxon/adae205c-5340-11e7-b82b-005056b0018f",
+    "https://www.nparks.gov.sg/florafaunaweb/flora/6/1/6152",
+    "https://www.botanicgardens.org.au/our-science/our-collections/plant-names-and-classifications/bromeliads"
+  ],
+  "additional_research_candidates": [
+    "lindenii",
+    "vittata",
+    "berteroniana",
+    "gloriosa",
+    "multiflora",
+    "roezlii",
+    "variegated forms",
+    "Tempo",
+    "Cherry",
+    "Ruby",
+    "Luna",
+    "Depladia",
+    "Symphony",
+    "Jazz",
+    "Mini Hope",
+    "Mini Libby"
+  ],
+  "photo_count": 14,
+  "actual_image_files": 0
+}

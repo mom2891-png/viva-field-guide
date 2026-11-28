@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "genus": "Tillandsia",
+  "family": "Bromeliaceae",
+  "name_ko": "틸란드시아",
+  "status": "draft",
+  "identification": [
+    "흡수성 잎 트리콤",
+    "가시 없는 잎 가장자리 흔함",
+    "착생 뿌리",
+    "로제트, 가짜 구근 또는 길어진 줄기"
+  ],
+  "records": [
+    {
+      "name": "Tillandsia xerographica",
+      "name_ko": "제로그라피카",
+      "name_type": "species",
+      "description": "은백색 넓은 말린 잎",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://airplantshop.com/products/xerographica-jumbo",
+          "image_url": "https://airplantshop.com/cdn/shop/files/Myproject-6_41.jpg?v=1762729992",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia tectorum Ecuador",
+      "name_ko": "텍토룸 에콰도르",
+      "name_type": "trade_label",
+      "description": "백색 솜털형 트리콤",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://youngsgardenshop.com/air-plants/tillandsia-tectorum-ecuador-67-air-plant/",
+          "image_url": "https://cdn11.bigcommerce.com/s-ca41wpfzci/images/stencil/1280x1280/products/509/1629/Air-Plant-Tectorum-XL-IMG_5404__77547.1638815513.jpg?c=2",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia harrisii",
+      "name_ko": "하리시아이",
+      "name_type": "species",
+      "description": "두꺼운 은녹색 뾰족한 잎",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://theartizanway.com/products/tillandsia-harrisii-air-plant",
+          "image_url": "https://theartizanway.com/cdn/shop/products/il_fullxfull.2279275068_7vcu_1080x.jpg?v=1604425987",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia andreana",
+      "name_ko": "안드레아나",
+      "name_type": "species",
+      "description": "가느다란 성게형 잎",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://www.natertek.com/products/tillandsia-andreana",
+          "image_url": "https://cdn.store-assets.com/s/739826/i/53354357.png?width=1024",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia bulbosa",
+      "name_ko": "불보사",
+      "name_type": "species",
+      "description": "녹색 문어형 잎과 가짜 구근",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://www.bellasbloom.com/products/tillandsia-bulbosa",
+          "image_url": "https://www.bellasbloom.com/cdn/shop/products/IMG_20210721_085233_200_1200x1200.jpg?v=1648602284",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia caput-medusae",
+      "name_ko": "카풋 메두사",
+      "name_type": "species",
+      "description": "굵고 은빛인 곡선형 잎",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://www.gualgarden.com/tillandsia-caput-medusae-l-b193d/",
+          "image_url": "https://media.gualgarden.com/product/tillandsia-caput-medusae-l-800x800.jpg?width=1200",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia butzii",
+      "name_ko": "부치아이",
+      "name_type": "species",
+      "description": "얼룩 밑동과 가느다란 잎",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://airplantaflor.com/products/butzii",
+          "image_url": "https://airplantaflor.com/cdn/shop/files/Butzii.png?v=1759416691&width=1000",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia streptophylla",
+      "name_ko": "스트렙토필라",
+      "name_type": "species",
+      "description": "넓은 리본형 곱슬 잎",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://www.gabriellaplants.com/products/tillandsia-streptophylla",
+          "image_url": "https://cdn.shopify.com/s/files/1/0073/7191/5333/products/gabriella-plants-1-tillandsia-streptophylla-bare-root-29588035567803.jpg?v=1641413229",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia ionantha 'Fuego'",
+      "name_ko": "이오난사 푸에고",
+      "name_type": "cultivar_candidate",
+      "description": "적색 발색 직립 잎",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://airplantaflor.com/products/ionantha-fuego",
+          "image_url": "https://airplantaflor.com/cdn/shop/products/Fuego2-3.png?v=1756777969&width=500",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia ionantha 'Rubra'",
+      "name_ko": "이오난사 루브라",
+      "name_type": "cultivar_candidate",
+      "description": "분홍 적색 발색 보라 꽃",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://www.estrepublicain.fr/culture-loisirs/2022/09/03/nancy-pepiniere-en-vert-le-retour",
+          "image_url": "https://cdn-s-www.estrepublicain.fr/images/3165A4E2-4C91-4E2E-A237-09E79B1ACC4E/NW_raw/presentation-d-une-collection-de-tillandsias-plus-familierement-appelees-filles-de-l-air-comme-cette-variete-de-ionantha-rubra-photo-er-patrice-saucourt-1662207852.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia ionantha 'Druid'",
+      "name_ko": "이오난사 드루이드",
+      "name_type": "cultivar_candidate",
+      "description": "황색 발색 백색 꽃",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://andysairplants.co.uk/products/tillandsia-ionantha-druid",
+          "image_url": "https://andysairplants.co.uk/cdn/shop/products/1-DSC_0845_530x%402x.jpg?v=1573154559",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia usneoides",
+      "name_ko": "우스네오이데스",
+      "name_type": "species",
+      "description": "실타래형 하수 줄기",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://www.blattpost.de/collections/farne",
+          "image_url": "https://www.blattpost.de/cdn/shop/files/Tillandsia-usneoides-grey-BLATTPOST-18775351.jpg?v=1759928579&width=533",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia fuchsii var. gracilis",
+      "name_ko": "푹시아이 그라실리스",
+      "name_type": "trade_label",
+      "description": "가는 은녹색 잎",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://theplantladysf.com/products/tillandsia-fuchsii-var-gracilis",
+          "image_url": "https://theplantladysf.com/cdn/shop/products/tillandsia-fuchsii-var-gracilis-3014050.png?v=1763710550",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia funckiana",
+      "name_ko": "푼키아나",
+      "name_type": "species",
+      "description": "줄기 따라 바늘잎 붉은 꽃",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/tillandsia-funckiana-sel1985-1875-merida",
+          "image_url": "https://tropiflora.com/cdn/shop/files/4177-2TillandsiafunckianaSEL85-1875_1200x630.jpg?v=1710352875",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia aeranthos 'Miniata'",
+      "name_ko": "아에란토스 미니아타",
+      "name_type": "cultivar_candidate",
+      "description": "뾰족한 녹색 잎 군락",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://www.tillandsia-prod.com/les-tillandsia-ou-filles-de-l-air/8-tillandsia-aeranthos-miniata-.html",
+          "image_url": "https://www.tillandsia-prod.com/33-large_default/tillandsia-aeranthos-miniata-.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia stricta Green",
+      "name_ko": "스트릭타 그린",
+      "name_type": "trade_label",
+      "description": "부드러운 녹색 잎 분홍 포엽",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://www.air-plants.com/products/tillandsia-stricta",
+          "image_url": "https://www.air-plants.com/cdn/shop/products/stricta_on_driftwood.jpg?v=1709839707",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    },
+    {
+      "name": "Tillandsia 'Curly Slim'",
+      "name_ko": "컬리 슬림",
+      "name_type": "hybrid_candidate",
+      "description": "넓은 나선형 잎 intermedia × streptophylla 판매처 계보",
+      "verification": "source label only; formal taxonomy/cultivar registration pending",
+      "photos": [
+        {
+          "source_url": "https://www.airplantsupplyco.com/products/tillandsia-curly-slim-t-intermedia-x-t-streptophylla-air-plant",
+          "image_url": "https://www.airplantsupplyco.com/cdn/shop/products/Air_Plant_Tillandsia_Slim_Curly-2.jpg?v=1715877681",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "status": "reference_only",
+          "download_status": "not tested"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://extension.psu.edu/tillandsias-as-houseplants",
+    "https://warren.cce.cornell.edu/gardening-landscape/warren-county-master-gardener-articles/air-plants-tillandsia",
+    "https://plants.ces.ncsu.edu/plants/tillandsia/",
+    "https://www.sandiegobromeliadsociety.org/tillandsias-aka-air-plants.html"
+  ],
+  "care": {
+    "placement": "ventilated upper zone only; xeric forms generally unsuitable for constantly wet vivariums",
+    "watering": "species dependent; allow drying between wetting, avoid trapped water in pseudobulbs",
+    "notes": "high humidity alone does not supply adequate water; no universal humidity target"
+  },
+  "photo_policy": "PHOTO_POLICY.md",
+  "integration": "EXTERNAL_DATABASES.md",
+  "photo_count": 17,
+  "actual_image_files": 0
+}

@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "genus": "Cryptanthus",
+  "name_ko": "크립탄투스",
+  "family": "Bromeliaceae",
+  "subfamily": "Bromelioideae",
+  "status": "draft",
+  "overview": "브라질 동부 중심의 주로 지생성 브로멜리아드. 낮은 별 모양 로제트, 물결형 잎 가장자리, 작은 중앙 꽃차례. 착생 탱크형과 달리 뿌리로 수분을 공급한다.",
+  "taxonomy_notes": "2017년 형태와 분자계통 연구에 따라 Hoplocryptanthus, Forzzaea, Rokautskyia 등이 재편됨. Lapanthus, Orthophytum, Sincoraea 관련 복합군. 현재 인정 종 수 미확인.",
+  "visual_groups": [
+    "녹색 넓은 잎",
+    "분홍·적색 세로무늬",
+    "흑색·은백색 가로무늬",
+    "녹색 단색 및 대형"
+  ],
+  "records": [
+    {
+      "name": "Cryptanthus beuckeri",
+      "name_ko": "베우케리",
+      "name_type": "species",
+      "description": "넓은 잎과 구별되는 잎자루, 녹색 얼룩; 강광 주의",
+      "photos": [
+        {
+          "source_url": "https://mybageecha.com/products/cryptanthus-beuckeri",
+          "image_url": "https://mybageecha.com/cdn/shop/products/IMG-20161221-WA0025_1024x.jpg?v=1591538004",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus beuckeri 'Robert Read'",
+      "name_ko": "로버트 리드",
+      "name_type": "cultivar_candidate",
+      "description": "넓은 녹색 단색 잎, 판매처 성체 폭 35~45cm",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/cryptanthus-beuckeri-large-green-form",
+          "image_url": "https://tropiflora.com/cdn/shop/products/9242-Cryptanthus-beuckeri_1200x630.jpg?v=1546326936",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus bivittatus 'Pink Starlite'",
+      "name_ko": "핑크 스타라이트",
+      "name_type": "cultivar_candidate",
+      "description": "분홍 가장자리, 녹갈색 중심, 낮은 로제트",
+      "photos": [
+        {
+          "source_url": "https://www.greenflow.hk/products/cryptanthus-bivittatus-pink-starlite",
+          "image_url": "https://www.greenflow.hk/cdn/shop/products/cryptanthus_bivittatus_pink_starlite_1_bdddb184-b08f-4df4-a34e-41eb414d4771.jpg?v=1634186372",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus 'Pink Star'",
+      "name_ko": "핑크 스타",
+      "name_type": "trade_label",
+      "description": "핑크 스타라이트 유사; 별개 품종 여부 미확인",
+      "photos": [
+        {
+          "source_url": "https://inakougei.co.jp/products/48539125",
+          "image_url": "https://inakougei.co.jp/cdn/shop/files/IMG_8055.jpg?v=1737598347&width=1445",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus 'Red Star'",
+      "name_ko": "레드 스타",
+      "name_type": "trade_label",
+      "description": "강한 적색 및 분홍 발색",
+      "photos": [
+        {
+          "source_url": "https://ruruplant.base.shop/items/140575376",
+          "image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/67f3a0e15f3487226ecd3857ba132a19.jpg?im=Resize%2Cwidth%3D1200%2Ctype%3Dnormal&imformat=generic&q=90",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus bivittatus Pink",
+      "name_ko": "비비타투스 분홍 유통형",
+      "name_type": "trade_label",
+      "description": "녹색 중앙 세로 띠, 분홍 가장자리; 품종 미확인",
+      "photos": [
+        {
+          "source_url": "https://www.ugaoo.com/products/earth-star-plant-pink",
+          "image_url": "https://www.ugaoo.com/cdn/shop/files/DSC_0175_a7cf8951-5cde-4c06-973f-50646f8e8d03.jpg?v=1710224837",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus zonatus",
+      "name_ko": "조나투스",
+      "name_type": "species_candidate",
+      "description": "적갈색 바탕 은백색 가로무늬, 물결 가장자리",
+      "photos": [
+        {
+          "source_url": "https://whatgrowsthere.com/grow/2025/02/18/earth-stars-cryptanthus/",
+          "image_url": "https://whatgrowsthere.com/grow/wp-content/uploads/2025/02/Cryptanthus-zonatus-2-scaled.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus 'Black Mystic'",
+      "name_ko": "블랙 미스틱",
+      "name_type": "cultivar_candidate",
+      "description": "어두운 바탕 불규칙 흰 가로 띠",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/cryptanthus-black-mystic",
+          "image_url": "https://tropiflora.com/cdn/shop/products/521-Cryptanthus-Black-Mystic_1200x630.jpg?v=1546250194",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        },
+        {
+          "source_url": "https://tropiflora.com/products/cryptanthus-black-mystic",
+          "image_url": "https://tropiflora.com/cdn/shop/products/521-2-Cryptanthus-Black-Mystic_1200x630.jpg?v=1546250194",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus 'Absolute Zero'",
+      "name_ko": "앱솔루트 제로",
+      "name_type": "cultivar_candidate",
+      "description": "넓은 은백색 띠, 판매처 성체 폭 25~35cm",
+      "photos": [
+        {
+          "source_url": "https://bromeliadparadise.com/products/cryptanthus-absolute-zero",
+          "image_url": "https://bromeliadparadise.com/cdn/shop/products/cryptanthus-absolute-zero-bromeliads-bromeliad-paradise-3_400x.jpg?v=1539052691",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus 'Elaine'",
+      "name_ko": "일레인",
+      "name_type": "cultivar_candidate",
+      "description": "은색 가로띠와 분홍 가장자리 세로무늬",
+      "photos": [
+        {
+          "source_url": "https://littleprinceplants.com/our-plants/plant-solutions/beau-chateau/cryptanthus-elain-earth-stars-bromeliad-4-5-pot/",
+          "image_url": "https://littleprinceplants.com/bv-wp-content/uploads/2023/08/Cryptanthus-Elaine-1-2048x2048.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus acaulis Green Form",
+      "name_ko": "아카울리스 녹색형",
+      "name_type": "trade_label",
+      "description": "밝은 녹색, 굴곡진 가장자리",
+      "photos": [
+        {
+          "source_url": "https://shopee.com.my/Cryptanthus-acaulis-green-form-%28pic-150324%29-i.146769368.6941566790",
+          "image_url": "https://down-my.img.susercontent.com/file/my-11134207-7r992-lsvku6bxws1j0f",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus acaulis 'Jade'",
+      "name_ko": "제이드",
+      "name_type": "cultivar_candidate",
+      "description": "연두색 삼각형~띠형 잎",
+      "photos": [
+        {
+          "source_url": "https://shopee.ph/Cryptanthus-acaulis-%27Jade%27-%28-Earth-Star-Crypthantus-Green-%29-i.288342362.11979598938",
+          "image_url": "https://down-ph.img.susercontent.com/file/4b0ffef97c423067a85774938a5e7893",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus fosterianus",
+      "name_ko": "포스테리아누스",
+      "name_type": "historical_species_name",
+      "description": "넓고 긴 잎, 물결 가로무늬; 현재 학명 처리 검증 필요",
+      "photos": [
+        {
+          "source_url": "https://www.pflanzenfreunde.com/lexika/bromelien/erdsterne.htm",
+          "image_url": "https://www.pflanzenfreunde.com/lexika/bromelien-bilder/cryptanthus-fosterianus.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        },
+        {
+          "source_url": "https://binette-et-jardin.ouest-france.fr/dossier-4831-cryptanthe.html",
+          "image_url": "https://binette-et-jardin.ouest-france.fr/images/dossiers/2023-01/cryptanthus-fosterianus-164432.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    },
+    {
+      "name": "Cryptanthus bivittatus 'Ruby Red'",
+      "name_ko": "루비 레드",
+      "name_type": "trade_label",
+      "description": "검붉은 중앙, 적색 세로무늬",
+      "photos": [
+        {
+          "source_url": "https://www.specialtytropicals.com/product-page/copy-of-copy-of-goeppertia-calathea-lietzei-white-fusion",
+          "image_url": "https://static.wixstatic.com/media/59df70_485fa98cbe4540c3a98af2f64e5c89ca~mv2.jpg/v1/fit/w_500%2Ch_500%2Cq_90/file.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "verification_status": "source label only"
+        }
+      ]
+    }
+  ],
+  "illustrations": [
+    {
+      "description": "물결형 잎 형태 예시; 종 미확인",
+      "source_url": "https://www.thespruce.com/grow-cryptanthus-inside-1902529",
+      "image_url": "https://fthmb.tqn.com/Q0buuVqAEbEVxnbqLhol16KhdYo%3D/960x0/filters%3Ano_upscale%28%29/GettyImages-dor920988-584b95c55f9b58a8cd117c19.jpg",
+      "license": "unknown",
+      "reuse_allowed": false,
+      "download_status": "not tested",
+      "verification_status": "source label only"
+    }
+  ],
+  "similar_taxa": [
+    {
+      "names": [
+        "Black Mystic",
+        "Absolute Zero",
+        "Elaine"
+      ],
+      "comparison": "검갈색 흰 가로띠 vs 넓은 은백색 띠 vs 분홍 가장자리와 가로띠"
+    },
+    {
+      "names": [
+        "Pink Starlite",
+        "Red Star",
+        "Ruby Red"
+      ],
+      "comparison": "분홍 가장자리 녹색 중앙 vs 강한 적색 vs 검붉은 중앙; 사진만으로 품종 확정 불가"
+    }
+  ],
+  "care": {
+    "placement": "하단 또는 배수되는 중단 식재 포켓",
+    "substrate": "보습성 및 통기성 확보, 침수 금지",
+    "light": "밝은 간접광, beuckeri 강광 주의",
+    "watering": "기질을 촉촉하게 유지하되 정체수 피함; 중앙 물통 지속 급수 불필요",
+    "propagation": "개화 후 모체 쇠퇴 및 자구 성장; 충분히 자란 뒤 분리",
+    "vivarium": "45×45×60cm 성체 폭 및 가시 확인, 약제 잔류 제거, 동물 안전성 미확인 시 주의"
+  },
+  "sources": [
+    "https://www.biotaxa.org/Phytotaxa/article/view/phytotaxa.318.1.1",
+    "https://www.biotaxa.org/Phytotaxa/article/view/phytotaxa.430.3.2",
+    "https://bromeliadsocietyhouston.org/common-genera/cryptanthus/",
+    "https://plants.ces.ncsu.edu/plants/cryptanthus-bivittatus/common-name/earth-star/",
+    "https://www.nparks.gov.sg/florafaunaweb/flora/6/7/6703",
+    "https://www.nparks.gov.sg/florafaunaweb/flora/9/1/9139",
+    "https://www.rhs.org.uk/plants/4970/cryptanthus/details",
+    "https://www.uaex.uada.edu/yard-garden/resource-library/plant-week/Cryptanthus-hybrids-Earth-Star-06-07-2019.aspx"
+  ],
+  "photo_count": 17,
+  "actual_image_files": 0,
+  "photo_policy": "PHOTO_POLICY.md",
+  "additional_research_candidates": [
+    "acaulis",
+    "bivittatus",
+    "bahianus",
+    "bromelioides",
+    "lacerdae",
+    "diversifolius",
+    "seidelianus",
+    "Ruby",
+    "Arlety",
+    "Ti",
+    "Nivea",
+    "Zebrinus",
+    "It",
+    "Osiris"
+  ],
+  "notes": "Additional candidates not counted as completed records. Trade labels may duplicate cultivar identities. All displayed unique images have links; no download or license validation."
+}

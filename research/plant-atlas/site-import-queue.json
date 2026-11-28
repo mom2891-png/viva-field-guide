@@ -1,0 +1,3594 @@
+{
+  "generated_at": "2026-11-28T00:48:09+00:00",
+  "source_catalog_sha256": "ee6ee150b1d45f836a5bad96d0a7ceb65fe94599e832981f58100cdcd0c63da7",
+  "warning": "기존 ID 후보만 계산. dist/plants.json 자동 덮어쓰기·신규 ID 생성 없음.",
+  "records": [
+    {
+      "research_id": "atlas-79f1e1c5456d05f2",
+      "name": "Aechmea chantinii 'Black'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-f0fe870ba9009150740e"
+      ]
+    },
+    {
+      "research_id": "atlas-8a20f66cf1149f48",
+      "name": "Aechmea chantinii 'Black Ice'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-702819edd7eb8a94214d"
+      ]
+    },
+    {
+      "research_id": "atlas-35351646ed322442",
+      "name": "Aechmea chantinii 'Samurai'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-2baa5b027a42244d1305"
+      ]
+    },
+    {
+      "research_id": "atlas-8f6e358821a74763",
+      "name": "Aechmea chantinii 'Shogun'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-a8ebe4a3daf605effad4"
+      ]
+    },
+    {
+      "research_id": "atlas-28779be2e858af2d",
+      "name": "Aechmea orlandiana (Rainbow trade form)",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-1f4790d79ad76bb62167"
+      ]
+    },
+    {
+      "research_id": "atlas-e6de6a35e8212efe",
+      "name": "Aechmea orlandiana 'Ensign'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-24ccd113558a8bb26dda",
+        "photo-9dc12ea27b39d7614d46"
+      ]
+    },
+    {
+      "research_id": "atlas-9667966ae597e78a",
+      "name": "Aechmea orlandiana 'Snowflake'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-ce424a3c3cfc15449fca"
+      ]
+    },
+    {
+      "research_id": "atlas-4cdc3d0186cecaf8",
+      "name": "Aechmea fasciata 'Primera'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-d38fc756ea70ff501c04"
+      ]
+    },
+    {
+      "research_id": "atlas-bd1795ed7e0786b9",
+      "name": "Aechmea nudicaulis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-f9ef87246bd4f3fcde4e"
+      ]
+    },
+    {
+      "research_id": "atlas-85c1a32753ec8115",
+      "name": "Aechmea 'Blue Rain'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-914f4cfd77bf530f9442"
+      ]
+    },
+    {
+      "research_id": "atlas-a73357e300050e26",
+      "name": "Aechmea recurvata var. benrathii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-0a3dcd68235862c84323"
+      ]
+    },
+    {
+      "research_id": "atlas-ebba77a9991c4ea3",
+      "name": "Aechmea blanchetiana",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-e9fda6df79f41eb5bb8e"
+      ]
+    },
+    {
+      "research_id": "atlas-e9dfe7cbb1562617",
+      "name": "Aechmea gamosepala",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-9c4095e45f200c8fcc80",
+        "photo-8c9d6c8008a4c6e7963e"
+      ]
+    },
+    {
+      "research_id": "atlas-191f44d737196949",
+      "name": "Aechmea fulgens var. discolor 'Vin Rose'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-e57b7b86c886a95b180c"
+      ]
+    },
+    {
+      "research_id": "atlas-6d68ff98df2d7288",
+      "name": "Aechmea distichantha",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-83228a68054c89595e7f"
+      ]
+    },
+    {
+      "research_id": "atlas-73f20e1f5e008a95",
+      "name": "Aechmea fasciata variegated",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-41bea04a3a3086df8267"
+      ]
+    },
+    {
+      "research_id": "atlas-5be6a02f6fc6a14d",
+      "name": "Aechmea chantinii 'De Leon'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-62f2ea3a3d42b4a45a98"
+      ]
+    },
+    {
+      "research_id": "atlas-c1f6341b21342165",
+      "name": "Aechmea recurvata 'Aztec Gold'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-6e119b37cd74c6bebdb2"
+      ]
+    },
+    {
+      "research_id": "atlas-fb7d40fc7062d385",
+      "name": "Anthurium crystallinum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-f41fe06f272bfec926f4"
+      ]
+    },
+    {
+      "research_id": "atlas-51c2ce632937a29a",
+      "name": "Anthurium clarinervium",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-43e2475be95126e355e2"
+      ]
+    },
+    {
+      "research_id": "atlas-a09bbc68c9d0c538",
+      "name": "Anthurium magnificum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-1b0f77236062ba5d25a8"
+      ]
+    },
+    {
+      "research_id": "atlas-df03e5048e7e572e",
+      "name": "Anthurium regale",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-20a37417fd9c4f85516b"
+      ]
+    },
+    {
+      "research_id": "atlas-65968784e69a43b3",
+      "name": "Anthurium forgetii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-22b62ca9d973be1af2fd"
+      ]
+    },
+    {
+      "research_id": "atlas-d0b1d24481bf095c",
+      "name": "Anthurium dressleri",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-06979daf1a6f04c8c91d"
+      ]
+    },
+    {
+      "research_id": "atlas-c2e5d09c349e6bf7",
+      "name": "Anthurium papillilaminum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-5a60ae4ff3600c74d77d"
+      ]
+    },
+    {
+      "research_id": "atlas-04840924ef697f28",
+      "name": "Anthurium nigrolaminum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-13b032041b2f6f97",
+      "name": "Anthurium aff. besseae",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-c8c6d687188d3ab3b6a1"
+      ]
+    },
+    {
+      "research_id": "atlas-3b97106166a7e773",
+      "name": "Anthurium carlablackiae",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-5e400e75c5361a8d",
+      "name": "Anthurium luxurians",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-a14eb277bc88b0aa30c4"
+      ]
+    },
+    {
+      "research_id": "atlas-dc71fe42ee81b553",
+      "name": "Anthurium radicans",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0c7f3b65d35f6dc7",
+      "name": "Anthurium luxurians 'Platinum'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-24656d05ff1408194339"
+      ]
+    },
+    {
+      "research_id": "atlas-c75e8397de1e6add",
+      "name": "Anthurium radicans × luxurians",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-2b35391564e9ae86d75c"
+      ]
+    },
+    {
+      "research_id": "atlas-ab1df59a34d71237",
+      "name": "Anthurium rugulosum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-64fd35df44161351345d"
+      ]
+    },
+    {
+      "research_id": "atlas-9d6e9f763154bc83",
+      "name": "Anthurium veitchii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-22f221a4a3f453ac4732"
+      ]
+    },
+    {
+      "research_id": "atlas-e281641c74b70745",
+      "name": "Anthurium warocqueanum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-0b743adcb5975fbd9c05"
+      ]
+    },
+    {
+      "research_id": "atlas-bb91db14bad29710",
+      "name": "Anthurium pallidiflorum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-c6f76f4c8e7edaba79a6"
+      ]
+    },
+    {
+      "research_id": "atlas-90533cb6826ad477",
+      "name": "Anthurium vittarifolium",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-81f98e76eab321ddd646"
+      ]
+    },
+    {
+      "research_id": "atlas-578f0d78920d18e9",
+      "name": "Anthurium friedrichsthalii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-e00f495cedeedde9",
+      "name": "Anthurium pendens",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-935367b12da77e52",
+      "name": "Anthurium metallicum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-bceda3a0a87bee8b6f14"
+      ]
+    },
+    {
+      "research_id": "atlas-375c21abbd58e29d",
+      "name": "Anthurium hookeri",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-8dc3862f853392c09311"
+      ]
+    },
+    {
+      "research_id": "atlas-5cd2baefbb0c0d94",
+      "name": "Anthurium plowmanii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-094eaf6c01c5ba5e6a7e"
+      ]
+    },
+    {
+      "research_id": "atlas-467b6af998f11b1b",
+      "name": "Anthurium jenmanii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-cd64797380548a5b",
+      "name": "Anthurium superbum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-fae421ad173eaa71",
+      "name": "Anthurium pedatoradiatum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-90901ffc21b54468ebad"
+      ]
+    },
+    {
+      "research_id": "atlas-fbf588cdbe75d3d7",
+      "name": "Anthurium polyschistum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-86764a56d5cc9224",
+      "name": "Anthurium clavigerum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-8786159a96cb4fe1",
+      "name": "Anthurium pandurilaminum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-4212f27b59732b92",
+      "name": "Anthurium scandens",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0aa2fdf018a5263c",
+      "name": "Anthurium gracile",
+      "existing_id_candidates": [
+        "plant-201"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-f5802dade6494acd",
+      "name": "Anthurium bakeri",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-ea4c25de0ba5997146ee"
+      ]
+    },
+    {
+      "research_id": "atlas-b1408f71c75b88a6",
+      "name": "Anthurium wendlingeri",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-f6fd838dceaa242345a9"
+      ]
+    },
+    {
+      "research_id": "atlas-fe7bce6ff768e477",
+      "name": "Anthurium crystallinum variegated",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-5a10a70ada6ba2d2",
+      "name": "Anthurium vittarifolium variegated",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-8c5a1a3ab96d76e3",
+      "name": "Anthurium Ace of Spades",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-a22228f77e293a85",
+      "name": "Anthurium Dorayaki",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-9423d76f273976f5",
+      "name": "Anthurium Silver Blush",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-1be306d3ec7bda38",
+      "name": "Anthurium andraeanum variegated",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-538aeba5b75f20b1",
+      "name": "Billbergia vittata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-46f91c5eef231dd9",
+      "name": "Billbergia zebrina",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-238b7191804400a5",
+      "name": "Billbergia saundersii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-04b491dcd789ed35",
+      "name": "Billbergia marmorata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-e4a41622c5cb6940",
+      "name": "Billbergia chlorosticta",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-eec0fbfb804bf89a",
+      "name": "Billbergia horrida",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d85a58ecf3719110",
+      "name": "Billbergia nutans",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-195542dab3501cceca4d",
+        "photo-39b88a85d6bf0a567c45"
+      ]
+    },
+    {
+      "research_id": "atlas-36c7425d2fa98c67",
+      "name": "Billbergia pyramidalis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-1a3026a2963863c8",
+      "name": "Billbergia amoena",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d68cd738ddd7f95e",
+      "name": "Billbergia distachia",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-478d6696d0b30e3f",
+      "name": "Billbergia alfonsi-joannis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-b95d18084b5d3eb5",
+      "name": "Billbergia leptopoda",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-7ffa44cd9c496a2b",
+      "name": "Billbergia Darth Vader",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-19a0efa28672e84fbe7a",
+        "photo-974d82a4d00ee03024c8"
+      ]
+    },
+    {
+      "research_id": "atlas-984c0b15a64ec126",
+      "name": "Billbergia La Noche",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-6c654f767b6b91da",
+      "name": "Billbergia Domingos Martins",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-80bc52c430f12fc3",
+      "name": "Billbergia Hallelujah",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-9e935e9901ba1a794182"
+      ]
+    },
+    {
+      "research_id": "atlas-5543d4451e8eedb5",
+      "name": "Billbergia Moulin Rouge",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-52cf697efd383236",
+      "name": "Billbergia Las Manchas",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-fb26ecd6b00b83fc",
+      "name": "Billbergia Alakai",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-de950a2ec70d3d9b",
+      "name": "Billbergia Beadleman",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-8fafac90c473959a",
+      "name": "Billbergia Novena",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-3e5b20002208cb64",
+      "name": "Billbergia Teng Ee",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-60daff9e270a1255",
+      "name": "Billbergia Casa Blanca",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-9150dcc2cb03a4bc",
+      "name": "Billbergia Limestone",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-361223ed5ca96a63",
+      "name": "Billbergia Poquito Mas",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-83cf72af10c07f1d",
+      "name": "Billbergia Poquito Blanco",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-8185c698b312ddd2",
+      "name": "Neoregelia lilliputiana",
+      "existing_id_candidates": [
+        "plant-24"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-b1e492e76a552f05",
+      "name": "Neoregelia ampullacea",
+      "existing_id_candidates": [
+        "plant-5"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-616abe1def0335a3",
+      "name": "Neoregelia pauciflora",
+      "existing_id_candidates": [
+        "plant-205"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-2cf6d74f80f6033f",
+      "name": "Neoregelia 'Chiquita Linda'",
+      "existing_id_candidates": [
+        "plant-227"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-7903fd1509d3d6b5",
+      "name": "Neoregelia 'Small Fry'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0bd50ca088d48d22",
+      "name": "Neoregelia 'Fireball' × ampullacea",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-4c12a8bcdb80a2b5",
+      "name": "Neoregelia 'Fireball'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-9635ddb7ea7c19ae",
+      "name": "Neoregelia 'Red of Rio'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-98a1303b280bd734",
+      "name": "Neoregelia 'Pimiento'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-8ab41d4744bb63621730"
+      ]
+    },
+    {
+      "research_id": "atlas-ce7daa4fa980e07e",
+      "name": "Neoregelia 'Kilauea Fire'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-da2e131c7dd520fa",
+      "name": "Neoregelia 'Wild Raspberry'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-76af5ed36254fb1d",
+      "name": "Neoregelia 'Pink Magic'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-19c9ed96282801c6",
+      "name": "Neoregelia tigrina",
+      "existing_id_candidates": [
+        "plant-26"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-fc0b34064d488b20",
+      "name": "Neoregelia chlorosticta",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0ec515595a40f74f",
+      "name": "Neoregelia 'Tiger Cub'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-ac244f2d98a23c9b",
+      "name": "Neoregelia 'Hannibal Lecter'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-c3f9cb26f1a8b754",
+      "name": "Neoregelia 'Gympie Tiger'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-1273308ba618db36",
+      "name": "Neoregelia 'Tiny Tot'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-1b8871a2de9b3550c85c"
+      ]
+    },
+    {
+      "research_id": "atlas-921ece89154e9d36",
+      "name": "Neoregelia carolinae 'Tricolor'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-e3e0114a12cf70e6",
+      "name": "Neoregelia spectabilis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-c04d4bfb7f3ac33c",
+      "name": "Neoregelia concentrica",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-534164a80b989d38",
+      "name": "Neoregelia marmorata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-92536bf1f6eec655",
+      "name": "Cryptanthus acaulis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-59da5c8d4d8ab4eb",
+      "name": "Cryptanthus alagoanus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-108a31143337fa41",
+      "name": "Cryptanthus apiculatantherus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-ad11c95270ff767e",
+      "name": "Cryptanthus bahianus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-91546d119c2b85fd",
+      "name": "Cryptanthus beuckeri",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0363aa7fcb8c1420",
+      "name": "Cryptanthus bibarrensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-23f4ce775bb9ec72",
+      "name": "Cryptanthus bivittatus",
+      "existing_id_candidates": [
+        "plant-51"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-a734b0fbfd27f092",
+      "name": "Cryptanthus boanovensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-ad64d8d362582fec",
+      "name": "Cryptanthus brevibracteatus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-f83dcb239514a9b2",
+      "name": "Cryptanthus brevifolius",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-cc4fd239b8892ad1",
+      "name": "Cryptanthus bromelioides",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-16d04dea998aaaaf",
+      "name": "Cryptanthus cajuitensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-8dcee914c7cbe5fa",
+      "name": "Cryptanthus capitatus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-08d26e03977df875",
+      "name": "Cryptanthus capitellatus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-9b44578b5e4045c8",
+      "name": "Cryptanthus colnagoi",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-5069ef11adf1d87e",
+      "name": "Cryptanthus coriaceus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-dbced6b475040aeb",
+      "name": "Cryptanthus correia-araujoi",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d0ac7b2bc956fd0b",
+      "name": "Cryptanthus crassifolius",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-3a5fbd5e7be8836d",
+      "name": "Cryptanthus cruzalmensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-a7500be4c611bc6f",
+      "name": "Cryptanthus delicatus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-a1ef62df2c5d06c6",
+      "name": "Cryptanthus diamantinensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-f35b77bbce96cd00",
+      "name": "Cryptanthus dianae",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-2898cbc5793740db",
+      "name": "Cryptanthus dorothyae",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-652dbba30c58d712",
+      "name": "Cryptanthus euglossinii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-5b1b6c82a41ee288",
+      "name": "Cryptanthus felixii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-f4dba9e0c5218cdb",
+      "name": "Cryptanthus flesheri",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-244a0e64a666bf9d",
+      "name": "Cryptanthus giganteus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0791161d8868c42b",
+      "name": "Cryptanthus grazielae",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-a349f06b9fa38e7b",
+      "name": "Cryptanthus guanduensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-dc11ae2c135e17da",
+      "name": "Cryptanthus heimenii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-008a32527112693d",
+      "name": "Cryptanthus ilhanus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-6697fe3175df0220",
+      "name": "Cryptanthus incrassatus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-b554af796352b835",
+      "name": "Cryptanthus lacerdae",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-52bb0302a84e9112",
+      "name": "Cryptanthus lutandensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-fcaeafe9c2cc64be",
+      "name": "Cryptanthus lutherianus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d8d0d15a3a3987b9",
+      "name": "Cryptanthus lyman-smithii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-639fd1e3f4a53589",
+      "name": "Cryptanthus marginatus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-469bb7afac85faa0",
+      "name": "Cryptanthus maritimus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-9cc961fcef731a93",
+      "name": "Cryptanthus minarum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-fcf24f87f3a27c14",
+      "name": "Cryptanthus osiris",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-80b955ec85e82958",
+      "name": "Cryptanthus pickelii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-3a09f64bd138335e",
+      "name": "Cryptanthus praetextus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-183f715ff4eadb51",
+      "name": "Cryptanthus pseudopetiolatus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-a855f2fcbea96551",
+      "name": "Cryptanthus reisii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-9d6a99e0f7bf385f",
+      "name": "Cryptanthus reptans",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-29ba74c924f9341b",
+      "name": "Cryptanthus rigidifolius",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-51f34c2dc1b1595a",
+      "name": "Cryptanthus robsonianus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-10fdecc0828bedad",
+      "name": "Cryptanthus santateresinhensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-13712f5b7fdb9a7b",
+      "name": "Cryptanthus santosii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-411c7755df4711e1",
+      "name": "Cryptanthus seidelianus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d7bd5bb93c44b1ae",
+      "name": "Cryptanthus sergipensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-2d9198913dbf5484",
+      "name": "Cryptanthus solidadeanus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-4671bf499562f444",
+      "name": "Cryptanthus spathulatifolius",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-9f91c5125bbe541d",
+      "name": "Cryptanthus tabuleiricola",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-01ee2a1fa4d4bd07",
+      "name": "Cryptanthus teretifolius",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-00d90bfa9fbbd49b",
+      "name": "Cryptanthus ubairensis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-10adaf89380b55d9",
+      "name": "Cryptanthus univittatus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-906a57b4839c21a2",
+      "name": "Cryptanthus venecianus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-c049f5f47e8b4ffa",
+      "name": "Cryptanthus vinosibracteatus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-3ccb0e1ebf4ffbfa",
+      "name": "Cryptanthus viridipetalus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-b245c0823e2efe65",
+      "name": "Cryptanthus viridovinosus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-1afb67ec106ae67a",
+      "name": "Cryptanthus walkerianus",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d9920be4f207e7c1",
+      "name": "Cryptanthus warren-loosei",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-773bb65008b6be56",
+      "name": "Cryptanthus zonatus",
+      "existing_id_candidates": [
+        "plant-206"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0ba11729b9e60265",
+      "name": "Cryptanthus bivittatus 'Red Star'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-1216235dd8dfb8d3",
+      "name": "Hohenbergia leopoldo-horstii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-fcba2333faef8ad728e2"
+      ]
+    },
+    {
+      "research_id": "atlas-a3fcfe4f85127226",
+      "name": "Hohenbergia pennae",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-cd864c20a829ba22",
+      "name": "Hohenbergia castellanosii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-3c1e872bb8688c3f",
+      "name": "Hohenbergia catingae var. elongata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-6ea4d2ee484185ca",
+      "name": "Hohenbergia correia-araujoi",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-f076a90258a3d9b9f0fb",
+        "photo-b3b79195ff35ca6e3f17"
+      ]
+    },
+    {
+      "research_id": "atlas-b8a9661f5650fa31",
+      "name": "Hohenbergia vestita",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-48bc5f9834795a79",
+      "name": "Hohenbergia burle-marxii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-529b464c3682d303",
+      "name": "Hohenbergia ridleyi",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d2394f67fd22128e",
+      "name": "Hohenbergia stellata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0fe2e20f100ab198",
+      "name": "Hohenbergia rosea",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d710b953afee26ef",
+      "name": "Hohenbergia edmundoi",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0c2a4250e01274e9",
+      "name": "Hohenbergia blanchetii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-85ea40da650dc984",
+      "name": "Hohenbergia leopoldo-horstii typical",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-4bd73c05cba84b9cbef1"
+      ]
+    },
+    {
+      "research_id": "atlas-5216d654020956c0",
+      "name": "Hohenbergia leopoldo-horstii Dark Clone",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-dd30a781995cfad540fa",
+        "photo-96e522dbc117fa8919a2"
+      ]
+    },
+    {
+      "research_id": "atlas-859bdbdd0f3537d4",
+      "name": "Hohenbergia leopoldo-horstii Black Form",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-2d5791c982258d8b",
+      "name": "Hohenbergia Purple Majesty",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-520a38e41f6dc776",
+      "name": "Hohenbergia Ice Tea",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-9c669ade7e0bdb61",
+      "name": "Hohenbergia Black Snow",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-7ee30490739852cf",
+      "name": "Hohenbergia Stellata Pink",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-ff1218ae00cddc86",
+      "name": "Hohenbergia Capricorn series",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-c2f51483c1ecd0ca",
+      "name": "Hohenbergia edmundoi × Neoregelia mooreana",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-b0f182b632b5f135",
+      "name": "Homalomena humilis green",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-caa966b2180d4795",
+      "name": "Homalomena humilis Green Narrow Sekadau",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-42f3cc25d17cfe25",
+      "name": "Homalomena sp. Velvet Leaf Lingga",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0a2ac91f9c0fc1fb",
+      "name": "Homalomena sp. Silver Velvet Jade Singkep",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-ee2d9a115ede0b23",
+      "name": "Homalomena humilis Red Velvet",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-dbf5ad49e1d21475ee97"
+      ]
+    },
+    {
+      "research_id": "atlas-2e9c4ec4e1ed2767",
+      "name": "Homalomena sp. Mt. Besar Type Red",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-28f374370df290efc649"
+      ]
+    },
+    {
+      "research_id": "atlas-9c888139a640d747",
+      "name": "Homalomena sp. Red Shoot Velvet",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-49dbeb23a126079418bd"
+      ]
+    },
+    {
+      "research_id": "atlas-05a5141162b1c758",
+      "name": "Homalomena sp. Amber Velvet Kepulauan Riau",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-cc4360ffc232cfe0",
+      "name": "Homalomena sp. Kpg. Rawak Sekadau ZOE0226-10",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-dcdff88abce28cdd26ec"
+      ]
+    },
+    {
+      "research_id": "atlas-b2ce649547faf11e",
+      "name": "Homalomena sp. Silver Red",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-1bb9f6bc324112231282"
+      ]
+    },
+    {
+      "research_id": "atlas-45696245d9506659",
+      "name": "Homalomena humilis Black Velvet Lingga",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d4093ad7f36ad7da",
+      "name": "Homalomena sp. Black Velvet Narrow Sulawesi",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-492a9c7a06a0b6b6",
+      "name": "Homalomena sp. Pahang Black",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-072887c36c07fd7d",
+      "name": "Homalomena sp. Sambas ZOE1125-18a",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-d0a1e6e691cde866c9ad"
+      ]
+    },
+    {
+      "research_id": "atlas-926e8b749bce1953",
+      "name": "Homalomena sp. Aceh Silver LA0613-00",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-c60ce7796d0fea28",
+      "name": "Homalomena sp. いぶし銀ベルベット",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-afa2877b7c76f8473d97"
+      ]
+    },
+    {
+      "research_id": "atlas-60ace485f42f26a3",
+      "name": "Homalomena sp. Platinum Velvet Black Platinum",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-53015cba9a6f120d",
+      "name": "Homalomena Silver Shield",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-009c36fe178ba39a",
+      "name": "Homalomena sp. Chamaecladon clade variegated Sumatera Utara",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-a893e7f2ffaa601ff4b3"
+      ]
+    },
+    {
+      "research_id": "atlas-f239b95d58fdd035",
+      "name": "Homalomena humilis Black Velvet variegated Lingga",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-5da646cf39309f3c",
+      "name": "Homalomena rubescens variegated",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-abc2cc7b1145a4ae",
+      "name": "Homalomena Selby",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-de1ea9152b8e9fcec5b5"
+      ]
+    },
+    {
+      "research_id": "atlas-16ad259b103d3220",
+      "name": "Homalomena rubescens",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-864d9413b8dd6777",
+      "name": "Homalomena aromatica",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-a3b948f321965fbb",
+      "name": "Homalomena expedita",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-c93c1893cd2885b1",
+      "name": "Homalomena ardua",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-9a040d9169113544",
+      "name": "Homalomena josefii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-221587de2680a48c",
+      "name": "Homalomena rex",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-b936fe5e961a811b",
+      "name": "Neoregelia punctatissima",
+      "existing_id_candidates": [
+        "plant-25"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-72f2e07af396ce59",
+      "name": "Neoregelia olens",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-2c94670d1e0eaa80",
+      "name": "Neoregelia burle-marxii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-bb573ac2c2b9eb95",
+      "name": "Neoregelia sarmentosa",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-f2bd5495d949ccf9",
+      "name": "Neoregelia zonata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-340b8e8c6fbfd04d",
+      "name": "Neoregelia carcharodon",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-3071a761f27ca40f",
+      "name": "Neoregelia princeps",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-8d104c1dc122a48a",
+      "name": "Neoregelia meyendorffii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-7254407d8a68a6f7",
+      "name": "Neoregelia 'Wee Willy'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-f17ec92aee8b814d4a90",
+        "photo-45fbdf84545794e32a0c",
+        "photo-55d5eed0bb2709a80022",
+        "photo-0e47050c3ae290e1c4a4"
+      ]
+    },
+    {
+      "research_id": "atlas-b9f5273dfe8229f9",
+      "name": "Neoregelia 'Donger'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-ebd290e4793ce914",
+      "name": "Neoregelia 'Baby Doll'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0a558b8e8526ee63",
+      "name": "Neoregelia 'Mini Misso'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-b02f287ae1454dfc",
+      "name": "Neoregelia 'Jade Fire'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-dde836b908ec9b4d",
+      "name": "Neoregelia 'Groves Red Tiger'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-278c5dd266227854",
+      "name": "Neoregelia 'Eye of the Tiger'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-54a81b91702eefd8",
+      "name": "Tillandsia xerographica",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-809ea0636d47ecdc048c"
+      ]
+    },
+    {
+      "research_id": "atlas-bb05bfe40d00849b",
+      "name": "Tillandsia tectorum Ecuador",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-e03be7d4852ed1e2ff35"
+      ]
+    },
+    {
+      "research_id": "atlas-35b31e5193239fc5",
+      "name": "Tillandsia harrisii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-224d1380ec15b4aa2503"
+      ]
+    },
+    {
+      "research_id": "atlas-81bddd25b2479190",
+      "name": "Tillandsia andreana",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-217c63fea110ecbab82a"
+      ]
+    },
+    {
+      "research_id": "atlas-10e9bb1c63c33f8e",
+      "name": "Tillandsia bulbosa",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-9cdb7a31931d87227f5e"
+      ]
+    },
+    {
+      "research_id": "atlas-38ea871d505b3a66",
+      "name": "Tillandsia caput-medusae",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-852b76a0d5f446bf0a8d"
+      ]
+    },
+    {
+      "research_id": "atlas-949686175a912ac5",
+      "name": "Tillandsia butzii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-6dfb8e047d3cf3fe4eb4"
+      ]
+    },
+    {
+      "research_id": "atlas-df4f52667da37eda",
+      "name": "Tillandsia streptophylla",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-48a64fbb707e34cfb4fa"
+      ]
+    },
+    {
+      "research_id": "atlas-a5d30e9a3154199f",
+      "name": "Tillandsia ionantha 'Fuego'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-099491ea77186651c0b3"
+      ]
+    },
+    {
+      "research_id": "atlas-fca73d1b48071848",
+      "name": "Tillandsia ionantha 'Rubra'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-508bccbaecf2c3f1a122"
+      ]
+    },
+    {
+      "research_id": "atlas-44e7a1cbb4c535d9",
+      "name": "Tillandsia ionantha 'Druid'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-7a59d9fb06a577e06e32"
+      ]
+    },
+    {
+      "research_id": "atlas-0d304a96204bf129",
+      "name": "Tillandsia usneoides",
+      "existing_id_candidates": [
+        "plant-29"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-3a9ee0b757db9b93c5eb"
+      ]
+    },
+    {
+      "research_id": "atlas-8050bbac92e045a8",
+      "name": "Tillandsia fuchsii var. gracilis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-54e49bbb365a7753efb7"
+      ]
+    },
+    {
+      "research_id": "atlas-857b6a54c031d050",
+      "name": "Tillandsia funckiana",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-ee2d590c01b04c31634f"
+      ]
+    },
+    {
+      "research_id": "atlas-38ef7a50a5e4376f",
+      "name": "Tillandsia aeranthos 'Miniata'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-58a84e419e3069c1e012"
+      ]
+    },
+    {
+      "research_id": "atlas-f237f4f64e313da8",
+      "name": "Tillandsia stricta Green",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-f976508bdbde964ce764"
+      ]
+    },
+    {
+      "research_id": "atlas-5bde03df9303640f",
+      "name": "Tillandsia 'Curly Slim'",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-eecfcf7e8517217da847"
+      ]
+    },
+    {
+      "research_id": "atlas-eac12696570862bc",
+      "name": "Vriesea hieroglyphica",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-036bace8f2b763cd2f23"
+      ]
+    },
+    {
+      "research_id": "atlas-f3c5aa5c9430b0af",
+      "name": "Vriesea fosteriana",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-6a9e7d7f9348a3e161ee",
+        "photo-b91cdef30efbd1c45e1d"
+      ]
+    },
+    {
+      "research_id": "atlas-74f78446e1d4984d",
+      "name": "Vriesea gigantea",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-55768a4efe58e488",
+      "name": "Vriesea fenestralis",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": [
+        "photo-5648f7591e5f7c560a83",
+        "photo-7fe91af9548c1728b7c3"
+      ]
+    },
+    {
+      "research_id": "atlas-5bc23afd1b109ed7",
+      "name": "Vriesea saundersii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d8d3d16e4bd21d9e",
+      "name": "Vriesea guttata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-1a5ff54490577fa1",
+      "name": "Vriesea poenulata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-94bb353087745d93",
+      "name": "Vriesea racinae",
+      "existing_id_candidates": [
+        "plant-237"
+      ],
+      "status": "existing_mapping_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-0dff5bbb67f38cba",
+      "name": "Vriesea scalaris",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-f188613c82c195b6",
+      "name": "Vriesea flammea",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-17156f7c8db0ca85",
+      "name": "Vriesea erythrodactylon",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-c0df08f2d6a3733d",
+      "name": "Vriesea carinata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-e20c98acb05dbf84",
+      "name": "Vriesea psittacina",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-46890a1be201c146",
+      "name": "Vriesea incurvata",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-c591dc1a1bd98c20",
+      "name": "Vriesea platynema",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-7fa3e12e209049ac",
+      "name": "Vriesea Red Chestnut",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-f4a940ded5cff54c",
+      "name": "Vriesea Megan",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-fd8bfcc067421659",
+      "name": "Vriesea Black Hawaiian",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-362482377b35812a",
+      "name": "Vriesea Cinnamon Cream",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-fe5b03773aba06d1",
+      "name": "Vriesea Fandango",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-46ab015e637fe344",
+      "name": "Vriesea RoRo",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-c3a0ef9295fd71be",
+      "name": "Vriesea Nova",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-749aa8d081198742",
+      "name": "Vriesea Bianca",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-34cf0e799449964f",
+      "name": "Vriesea Speckles",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-f026ad77a0d62209",
+      "name": "Vriesea Daintree Forest",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-bd4df3bb1dc60555",
+      "name": "Vriesea Snowman",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-75a9ea564522fca4",
+      "name": "Vriesea platynema variegated",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-61d29c10983867db",
+      "name": "Vriesea Astrid",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-94f025285320dcbe",
+      "name": "Vriesea Charlotte",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-d8c215881f6c97dd",
+      "name": "Vriesea Christiane",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    },
+    {
+      "research_id": "atlas-111c1d354a069779",
+      "name": "Vriesea Poelmanii",
+      "existing_id_candidates": [],
+      "status": "new_entry_review",
+      "review_requirements": [
+        "학명·품종·동의어",
+        "전신 사진·사진별 권리",
+        "비바리움 적합성과 종별 관리"
+      ],
+      "linked_photo_ids": []
+    }
+  ]
+}

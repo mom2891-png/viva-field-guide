@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-28",
+  "method": "실제 저장 원본 16개의 비율 유지 축소본을 비교. 최종 식물 동정 검증과 구분한다.",
+  "reviews": [
+    {
+      "photo_id": "photo-1b680309d2470ff2851c",
+      "status": "not_primary",
+      "reason": "주변 식생이 많고 개체 전체 외형이 불명확"
+    },
+    {
+      "photo_id": "photo-d5bae32d272e5d433f2c",
+      "status": "detail_only",
+      "reason": "꽃차례 중심의 부분 사진"
+    },
+    {
+      "photo_id": "photo-aa2425dcfb2f26ee637a",
+      "status": "detail_only",
+      "reason": "열매 확대 사진"
+    },
+    {
+      "photo_id": "photo-a006e8d95bb3a35647b2",
+      "status": "habit_candidate",
+      "reason": "잎 배열과 착생 모습 비교 가능. 원출처 종명이며 독립 동정 대기"
+    },
+    {
+      "photo_id": "photo-07379ced1a69c31051c6",
+      "status": "habit_candidate",
+      "reason": "잎 배열·생장 환경 참고. 앞 후보와 같은 개체일 수 있어 독립 개체로 집계하지 않음"
+    },
+    {
+      "photo_id": "photo-dc68534f1a7136b60951",
+      "status": "detail_only",
+      "reason": "열매 확대 사진"
+    },
+    {
+      "photo_id": "photo-b78f5a081e6d74f5930e",
+      "status": "detail_only",
+      "reason": "열매 확대, 앞 사진과 유사 구도"
+    },
+    {
+      "photo_id": "photo-297a6ecbd99c2af5ca2a",
+      "status": "detail_only",
+      "reason": "잎·열매 일부만 보임"
+    },
+    {
+      "photo_id": "photo-74ee21342dedf9673caf",
+      "status": "detail_only",
+      "reason": "잎·열매 일부, 앞 후보와 유사 구도"
+    },
+    {
+      "photo_id": "photo-08b66f44109297582430",
+      "status": "detail_only",
+      "reason": "꽃차례 중심 확대"
+    },
+    {
+      "photo_id": "photo-0f9ddad485418dbfa60b",
+      "status": "habit_candidate",
+      "reason": "로제트 전체 형태가 비교적 잘 보임. 원출처 종명이며 독립 동정 대기"
+    },
+    {
+      "photo_id": "photo-7024867f70bab1a63c02",
+      "status": "detail_only",
+      "reason": "꽃차례 중심, 식물 전체 외형 확인 어려움"
+    },
+    {
+      "photo_id": "photo-14bb92fd2cf261c72154",
+      "status": "not_primary",
+      "reason": "식물이 멀고 주변 가지와 겹침"
+    },
+    {
+      "photo_id": "photo-864a08533858e1116486",
+      "status": "detail_only",
+      "reason": "꽃차례 중심, 잎 전체 외형 확인 어려움"
+    },
+    {
+      "photo_id": "photo-29e5bdf02083bc8b3543",
+      "status": "not_primary",
+      "reason": "원거리·그늘로 전체 외형 비교 어려움"
+    },
+    {
+      "photo_id": "photo-22ec85caf4a3efa84aaf0",
+      "status": "not_primary",
+      "reason": "원거리·부분 가림으로 식물 형태 비교 어려움"
+    },
+    {
+      "photo_id": "photo-224c1c3abcb7279c217c",
+      "status": "detail_only",
+      "reason": "꽃 중심 확대·잎 일부 잘림·유사 개체 구도"
+    },
+    {
+      "photo_id": "photo-bc5a81a9d32b62012d91",
+      "status": "detail_only",
+      "reason": "꽃 중심 확대·잎 일부 잘림·유사 개체 구도"
+    },
+    {
+      "photo_id": "photo-ccaa983f130e932caab1",
+      "status": "detail_only",
+      "reason": "꽃 중심 확대·잎 일부 잘림·유사 개체 구도"
+    },
+    {
+      "photo_id": "photo-f08b5f5c0d153c9a7849",
+      "status": "detail_only",
+      "reason": "꽃 중심 확대·잎 일부 잘림·유사 개체 구도"
+    },
+    {
+      "photo_id": "photo-dc1fe1b4c38280b7fec7",
+      "status": "detail_only",
+      "reason": "꽃 중심 확대·잎 일부 잘림·유사 개체 구도"
+    },
+    {
+      "photo_id": "photo-bb0962110c53c27ea8ee",
+      "status": "habit_candidate",
+      "reason": "로제트·생장형 비교 후보. 원출처 종명이며 독립 동정 대기"
+    },
+    {
+      "photo_id": "photo-b1219399bdff435329ba",
+      "status": "habit_candidate",
+      "reason": "로제트·생장형 비교 후보. 원출처 종명이며 독립 동정 대기"
+    },
+    {
+      "photo_id": "photo-c650d01247ce3569519a",
+      "status": "not_primary",
+      "reason": "군락·원거리 또는 손·주변 식생으로 대표 사진에 부적합"
+    },
+    {
+      "photo_id": "photo-694770b12d1cdd6d7701",
+      "status": "not_primary",
+      "reason": "군락·원거리 또는 손·주변 식생으로 대표 사진에 부적합"
+    },
+    {
+      "photo_id": "photo-072b7ebf1ba944dcac05",
+      "status": "not_primary",
+      "reason": "군락·원거리 또는 손·주변 식생으로 대표 사진에 부적합"
+    },
+    {
+      "photo_id": "photo-e9e27ac410cca81134c7",
+      "status": "not_primary",
+      "reason": "군락·원거리 또는 손·주변 식생으로 대표 사진에 부적합"
+    },
+    {
+      "photo_id": "photo-dc95de4b367fe6523691",
+      "status": "habit_candidate",
+      "reason": "로제트·생장형 비교 후보. 원출처 종명이며 독립 동정 대기"
+    }
+  ]
+}

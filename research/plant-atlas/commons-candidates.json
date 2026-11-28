@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "queries": {
+    "Anthurium nigrolaminum": {
+      "checked_at": "2026-11-28T00:32:08+00:00",
+      "status": "no_results",
+      "photo_ids": []
+    },
+    "Anthurium carlablackiae": {
+      "checked_at": "2026-11-28T00:32:10+00:00",
+      "status": "no_results",
+      "photo_ids": []
+    },
+    "Anthurium radicans": {
+      "checked_at": "2026-11-28T00:32:13+00:00",
+      "status": "candidates",
+      "photo_ids": [
+        "146183444"
+      ]
+    },
+    "Anthurium friedrichsthalii": {
+      "checked_at": "2026-11-28T00:32:15+00:00",
+      "status": "no_results",
+      "photo_ids": []
+    },
+    "Anthurium pendens": {
+      "checked_at": "2026-11-28T00:32:17+00:00",
+      "status": "no_results",
+      "photo_ids": []
+    },
+    "Anthurium jenmanii": {
+      "checked_at": "2026-11-28T00:32:20+00:00",
+      "status": "candidates",
+      "photo_ids": [
+        "36233745",
+        "36233744"
+      ]
+    },
+    "Anthurium superbum": {
+      "checked_at": "2026-11-28T00:32:22+00:00",
+      "status": "candidates",
+      "photo_ids": [
+        "41096935",
+        "61186812"
+      ]
+    },
+    "Anthurium polyschistum": {
+      "checked_at": "2026-11-28T00:32:24+00:00",
+      "status": "candidates",
+      "photo_ids": [
+        "85275630",
+        "13286015"
+      ]
+    },
+    "Anthurium clavigerum": {
+      "checked_at": "2026-11-28T00:32:26+00:00",
+      "status": "candidates",
+      "photo_ids": [
+        "87752765",
+        "53391079"
+      ]
+    },
+    "Anthurium pandurilaminum": {
+      "checked_at": "2026-11-28T00:32:28+00:00",
+      "status": "no_results",
+      "photo_ids": []
+    },
+    "Anthurium scandens": {
+      "checked_at": "2026-11-28T00:32:30+00:00",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  },
+  "photos": {
+    "146183444": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Anthurium_radicans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthurium_radicans.jpg",
+      "photographer": "Aureonatal",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Anthurium_radicans.jpg",
+      "reuse_allowed": true,
+      "verification_status": "검색 후보; 종·품종 일치·전신·무문자 시각 검수 대기",
+      "description": "Planta rasteira com 4 folhas, formato ovalado, bulada, nervuras afundadas.",
+      "matched_record_ids": [
+        "atlas-dc71fe42ee81b553"
+      ]
+    },
+    "36233745": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Anthurium_jenmanii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthurium_jenmanii.jpg",
+      "photographer": "Mokkie",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Anthurium_jenmanii.jpg",
+      "reuse_allowed": true,
+      "verification_status": "검색 후보; 종·품종 일치·전신·무문자 시각 검수 대기",
+      "description": "Anthurium jenmanii",
+      "matched_record_ids": [
+        "atlas-467b6af998f11b1b"
+      ]
+    },
+    "36233744": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Anthurium_jenmanii_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthurium_jenmanii_1.jpg",
+      "photographer": "Mokkie",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Anthurium_jenmanii_1.jpg",
+      "reuse_allowed": true,
+      "verification_status": "검색 후보; 종·품종 일치·전신·무문자 시각 검수 대기",
+      "description": "Anthurium jenmanii",
+      "matched_record_ids": [
+        "atlas-467b6af998f11b1b"
+      ]
+    },
+    "41096935": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Anthurium_superbum_-_Bloedel_Floral_Conservatory%2C_Queen_Elizabeth_Park_-_Vancouver%2C_Canada_-_DSC07551.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthurium_superbum_-_Bloedel_Floral_Conservatory,_Queen_Elizabeth_Park_-_Vancouver,_Canada_-_DSC07551.JPG",
+      "photographer": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Anthurium_superbum_-_Bloedel_Floral_Conservatory,_Queen_Elizabeth_Park_-_Vancouver,_Canada_-_DSC07551.JPG",
+      "reuse_allowed": true,
+      "verification_status": "검색 후보; 종·품종 일치·전신·무문자 시각 검수 대기",
+      "description": "Botanical specimen in Bloedel Floral Conservatory, Queen Elizabeth Park - Vancouver, British Columbia, Canada.",
+      "matched_record_ids": [
+        "atlas-cd64797380548a5b"
+      ]
+    },
+    "61186812": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Anthurium_superbum_2zz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthurium_superbum_2zz.jpg",
+      "photographer": "Photo by David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Anthurium_superbum_2zz.jpg",
+      "reuse_allowed": true,
+      "verification_status": "검색 후보; 종·품종 일치·전신·무문자 시각 검수 대기",
+      "description": "Location taken: Longwood Gardens, Kennett Square, Pennsylvania.. Names: Anthurium superbum Madison, Anthuriu Classification: Plantae > Magnoliophyta > Liliopsida > Alismatales > Araceae > Anthurieae > Anthurium > Anthurium superbum.",
+      "matched_record_ids": [
+        "atlas-cd64797380548a5b"
+      ]
+    },
+    "85275630": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Anthurium_polyschistum_kz02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthurium_polyschistum_kz02.jpg",
+      "photographer": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Anthurium_polyschistum_kz02.jpg",
+      "reuse_allowed": true,
+      "verification_status": "검색 후보; 종·품종 일치·전신·무문자 시각 검수 대기",
+      "description": "Anthurium polyschistum in the Botanischer Garten, Berlin-Dahlem",
+      "matched_record_ids": [
+        "atlas-fbf588cdbe75d3d7"
+      ]
+    },
+    "13286015": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Anthuriumpolyschistumjuvenile-araceum1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthuriumpolyschistumjuvenile-araceum1.jpg",
+      "photographer": "Abrimaal",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Anthuriumpolyschistumjuvenile-araceum1.jpg",
+      "reuse_allowed": true,
+      "verification_status": "검색 후보; 종·품종 일치·전신·무문자 시각 검수 대기",
+      "description": "Anthurium polyschistum, a juvenile plant",
+      "matched_record_ids": [
+        "atlas-fbf588cdbe75d3d7"
+      ]
+    },
+    "87752765": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Anthurium_clavigerum_-_Bl%C3%A4tter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthurium_clavigerum_-_Bl%C3%A4tter.jpg",
+      "photographer": "Alialb",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Anthurium_clavigerum_-_Bl%C3%A4tter.jpg",
+      "reuse_allowed": true,
+      "verification_status": "검색 후보; 종·품종 일치·전신·무문자 시각 검수 대기",
+      "description": "Standort: Palmetum in Santa Cruz de Tenerife, Kanarische Inseln, Spanien. Februar 2020. 28,452 -16,256",
+      "matched_record_ids": [
+        "atlas-86764a56d5cc9224"
+      ]
+    },
+    "53391079": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Anthurium_clavigerum_kz2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthurium_clavigerum_kz2.jpg",
+      "photographer": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:Anthurium_clavigerum_kz2.jpg",
+      "reuse_allowed": true,
+      "verification_status": "검색 후보; 종·품종 일치·전신·무문자 시각 검수 대기",
+      "description": "Anthurium clavigerum at Garfield Park Conservatory",
+      "matched_record_ids": [
+        "atlas-86764a56d5cc9224"
+      ]
+    }
+  }
+}

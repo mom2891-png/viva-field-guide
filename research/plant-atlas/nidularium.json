@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "genus": "Nidularium",
+  "name_ko": "니둘라리움",
+  "family": "Bromeliaceae",
+  "subfamily": "Bromelioideae",
+  "status": "draft",
+  "overview": "브라질 동·남부 대서양림 중심의 지생·착생 브로멜리아드. 둥지형 꽃차례, 발달한 포엽 안에 여러 꽃 무리가 위치하는 것이 일반적. procerum은 꽃차례가 상대적으로 높음.",
+  "morphology": [
+    "띠 모양 잎",
+    "가장자리 작은 가시",
+    "깔때기형 로제트",
+    "꽃차례 포엽과 실제 꽃잎 색 구별"
+  ],
+  "records": [
+    {
+      "name": "Nidularium innocentii",
+      "name_ko": "이노센티아이",
+      "name_type": "species",
+      "description": "넓은 녹색 잎, 적색 끝 포엽과 흰 꽃; 자주색 잎만으로 purpureum과 구분 불가",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.bromeliad.org.au/pictures/Nidularium/innocentii.htm",
+          "image_url": "https://www.bromeliad.org.au/pictures/Nidularium/innocentii_b.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Nidularium fulgens",
+      "name_ko": "풀겐스",
+      "name_type": "species",
+      "description": "녹색 반점, 적색 포엽과 청보라 꽃; innocentii와 꽃잎 색 비교",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://andysairplants.co.uk/products/nidularium-fulgens",
+          "image_url": "https://andysairplants.co.uk/cdn/shop/files/DSC_0606_1200x1200.jpg?v=1696322084",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Nidularium procerum",
+      "name_ko": "프로세룸",
+      "name_type": "species",
+      "description": "긴 띠형 잎, 상대적으로 높이 솟는 꽃차례, 분홍 적자색 포엽",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.birdrocktropicals.com/nidularium-procerum/",
+          "image_url": "https://cdn11.bigcommerce.com/s-oleys7b88y/products/1468/images/3683/53B5EB56-9FB7-4618-BD2C-86A28DA94F19__72276.1702582845.500.750.jpg?c=2",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Nidularium scheremetiewii",
+      "name_ko": "셰레메티에비아이",
+      "name_type": "species",
+      "description": "좁은 녹색 잎, 분홍색 뾰족한 포엽, 청보라 꽃",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.bromeliad.org.au/pictures/Nidularium/scheremetiewii.htm",
+          "image_url": "https://www.bromeliad.org.au/pictures/Nidularium/scheremetiewii_b2.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Nidularium atalaiaense",
+      "name_ko": "아탈라이아엔세",
+      "name_type": "species",
+      "description": "밝은 녹색 좁은 잎과 톱니; 개화 전 사진",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://item.rakuten.co.jp/bandlaqua/62079/",
+          "image_url": "https://image.rakuten.co.jp/bandlaqua/cabinet/imgrc0111673143.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Nidularium amazonicum var. (trade label)",
+      "name_ko": "아마조니쿰 무늬 유통형",
+      "name_type": "trade_label",
+      "description": "녹색 적갈색, 일부 세로무늬; 정확한 변종명 미확인",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://shopee.tw/i.5990007.28969063498",
+          "image_url": "https://down-tw.img.susercontent.com/file/tw-11134207-7ras8-m34t63qce99052",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Nidularium innocentii 'Bahia Variegated'",
+      "name_ko": "바이아 바리에가티드",
+      "name_type": "cultivar_candidate",
+      "description": "중앙 크림 세로무늬, 판매처는 Bahia 야생 발견형으로 소개",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://tropiflora.com/products/nidularium-innocentii-bahia-variegated",
+          "image_url": "https://tropiflora.com/cdn/shop/products/6424-5NidulariuminnocentiiVariegated_1200x630.jpg?v=1677336174",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Nidularium innocentii 'Lineatum'",
+      "name_ko": "리네아툼",
+      "name_type": "cultivar_candidate",
+      "description": "가느다란 여러 흰색 세로띠",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.bromeliad.org.au/pictures/Nidularium/Lineatum.htm",
+          "image_url": "https://www.bromeliad.org.au/pictures/Nidularium/innocentii_var_Lineatum_f.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Nidularium innocentii Dark Purple Form",
+      "name_ko": "다크 퍼플",
+      "name_type": "trade_label",
+      "description": "녹색과 자주색 잎; purpureum과 구별하려면 꽃잎 확인",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://www.birdrocktropicals.com/nidularium-innocentii-dark-purple-form/",
+          "image_url": "https://cdn11.bigcommerce.com/s-oleys7b88y/images/stencil/original/products/1253/3067/C49E142D-6893-4B2C-931A-9EED09851DF1__68109.1644616261.jpg?c=2",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    },
+    {
+      "name": "Nidularium 'Rutilan Regel'",
+      "name_ko": "루틸란 레겔",
+      "name_type": "cultivar_candidate",
+      "description": "넓은 크림색 세로무늬와 적색 포엽",
+      "verification": "source label; specimen identity and cultivar registration not independently verified",
+      "photos": [
+        {
+          "source_url": "https://bromeliad.org.au/pictures/Nidularium/rutilans.htm",
+          "image_url": "https://bromeliad.org.au/pictures/Nidularium/RutilanRegel_b.jpg",
+          "license": "unknown",
+          "reuse_allowed": false,
+          "download_status": "not tested",
+          "local_path": null
+        }
+      ]
+    }
+  ],
+  "accepted_species_visible_in_POWO": [
+    "Nidularium albiflorum",
+    "Nidularium alegrense",
+    "Nidularium altimontanum",
+    "Nidularium alvimii",
+    "Nidularium amazonicum",
+    "Nidularium amorimii",
+    "Nidularium angustibracteatum",
+    "Nidularium angustifolium",
+    "Nidularium antoineanum",
+    "Nidularium apiculatum",
+    "Nidularium atalaiaense",
+    "Nidularium azureum",
+    "Nidularium bicolor",
+    "Nidularium bocainensis",
+    "Nidularium campo-alegrensis",
+    "Nidularium campos-portoi",
+    "Nidularium cariacicaense",
+    "Nidularium catarinense",
+    "Nidularium corallinum",
+    "Nidularium espiritosantense",
+    "Nidularium ferdinando-coburgii",
+    "Nidularium ferrugineum",
+    "Nidularium fradense",
+    "Nidularium fulgens",
+    "Nidularium innocentii",
+    "Nidularium itatiaiae",
+    "Nidularium jonesianum",
+    "Nidularium kautskyanum",
+    "Nidularium krisgreeniae",
+    "Nidularium linehamii",
+    "Nidularium longiflorum",
+    "Nidularium mangaratibense",
+    "Nidularium marigoi",
+    "Nidularium minutum",
+    "Nidularium organense",
+    "Nidularium picinguabensis",
+    "Nidularium procerum",
+    "Nidularium purpureum",
+    "Nidularium rolfianum",
+    "Nidularium rosulatum",
+    "Nidularium rubens",
+    "Nidularium rutilans",
+    "Nidularium scheremetiewii",
+    "Nidularium serratum",
+    "Nidularium utriculosum",
+    "Nidularium viridipetalum"
+  ],
+  "taxonomy_notes": "POWO retrieved visible list 46 species; full list count may differ, verify before claiming total. N. purpureum red petals vs N. innocentii white petals. Former Nidularium billbergioides now Canistropsis billbergioides; verify accepted name before integration. Longiflorum image excluded because source flags misidentifications.",
+  "visual_groups": [
+    "녹색과 적색 포엽",
+    "녹색·적갈색",
+    "무늬종·자주색"
+  ],
+  "similar_taxa": [
+    {
+      "names": [
+        "Nidularium innocentii",
+        "Nidularium fulgens"
+      ],
+      "comparison": "흰 꽃과 비교적 단색 잎 vs 청보라 꽃과 녹색 반점"
+    },
+    {
+      "names": [
+        "Nidularium",
+        "Neoregelia"
+      ],
+      "comparison": "발달한 일차 포엽에 여러 꽃 무리 vs 중앙에 단순 꽃차례가 흔함; 예외 있음"
+    }
+  ],
+  "care": {
+    "placement": "45×45×60cm 중단 또는 배수되는 하단, 성체 폭 확인",
+    "light": "중간~밝은 간접광, 강광 순화",
+    "humidity": "습윤하되 통풍 확보",
+    "substrate": "통기·배수되는 바크 혼합 기질, 밑동 매몰 금지",
+    "water": "탱크 물 정기 교환, 기질 침수 방지, 동물 오염 제거",
+    "propagation": "자구 분리",
+    "animal_safety": "가시와 약제 잔류 확인, 독성 미확인"
+  },
+  "sources": [
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328329-2",
+    "https://hortflora.rbg.vic.gov.au/taxon/adae2ee4-5340-11e7-b82b-005056b0018f",
+    "https://hortflora.rbg.vic.gov.au/taxon/adae31d2-5340-11e7-b82b-005056b0018f",
+    "https://www.sciencedirect.com/science/article/pii/S0367253021001730",
+    "https://www.bromeliad.org.au/pictures/Nidularium/longiflorum.htm"
+  ],
+  "photo_count": 10,
+  "actual_image_files": 0,
+  "photo_policy": "PHOTO_POLICY.md"
+}
